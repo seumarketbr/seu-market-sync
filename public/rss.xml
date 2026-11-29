@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:43:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:32:35 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O novo hábito de comprar sem sair de casa</title>
+      <link>https://seumarketbr.com.br/blog/o-novo-habito-de-comprar-sem-sair-de-casa</link>
+      <description>A rotina de descer até a portaria ou caminhar até a esquina para comprar um item esquecido está mudando de figura em muitos condomínios brasileiros. O minimercado autônomo instalado dentro do próprio </description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-novo-habito-de-comprar-sem-sair-de-casa</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Minimercado autônomo: a revolução 24 h que chega aos condomínios</title>
       <link>https://seumarketbr.com.br/blog/minimercado-autonomo-a-revolucao-24-h-que-chega-aos-condominios</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/a-conveniencia-que-vende-apartamentos-como-amenities-estao-redefinindo-onde-mora</link>
       <description>Escolher onde morar já não é mais uma decisão baseada apenas em localização, preço ou tamanho do imóvel. Hoje, uma parcela significativa dos compradores e inquilinos considera os benefícios que o cond</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-conveniencia-que-vende-apartamentos-como-amenities-estao-redefinindo-onde-mora</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O funcionamento de um minimercado autônomo dentro de um condomínio gera uma quantidade significativa</title>
-      <link>https://seumarketbr.com.br/blog/o-funcionamento-de-um-minimercado-autonomo-dentro-de-um-condominio-gera-uma-quan</link>
-      <description>O funcionamento de um minimercado autônomo dentro de um condomínio gera uma quantidade significativa de informações a cada transação realizada. Diferente do varejo tradicional, onde muitas vezes o loj</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-funcionamento-de-um-minimercado-autonomo-dentro-de-um-condominio-gera-uma-quan</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
