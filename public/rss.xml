@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:32:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:04:10 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A segurança como pilar do varejo autônomo em condomínios</title>
+      <link>https://seumarketbr.com.br/blog/a-seguranca-como-pilar-do-varejo-autonomo-em-condominios</link>
+      <description>O crescimento dos minimercados autônomos dentro de condomínios residenciais e comerciais trouxe uma nova dinâmica para o varejo de proximidade. Diferente de uma loja de rua tradicional, onde o fluxo d</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-seguranca-como-pilar-do-varejo-autonomo-em-condominios</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>O novo hábito de comprar sem sair de casa</title>
       <link>https://seumarketbr.com.br/blog/o-novo-habito-de-comprar-sem-sair-de-casa</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/a-chegada-de-um-minimercado-autonomo-em-um-condominio-residencial-costuma-comeca</link>
       <description>A chegada de um minimercado autônomo em um condomínio residencial costuma começar muito antes da instalação física dos equipamentos. Tudo se inicia quando moradores ou síndicos percebem que a rotina d</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-chegada-de-um-minimercado-autonomo-em-um-condominio-residencial-costuma-comeca</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Conveniência que Vende Apartamentos: Como Amenities Estão Redefinindo Onde Moramos</title>
-      <link>https://seumarketbr.com.br/blog/a-conveniencia-que-vende-apartamentos-como-amenities-estao-redefinindo-onde-mora</link>
-      <description>Escolher onde morar já não é mais uma decisão baseada apenas em localização, preço ou tamanho do imóvel. Hoje, uma parcela significativa dos compradores e inquilinos considera os benefícios que o cond</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-conveniencia-que-vende-apartamentos-como-amenities-estao-redefinindo-onde-mora</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
