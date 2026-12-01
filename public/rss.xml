@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:34:11 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A lógica por trás do varejo autônomo em condomínios</title>
+      <link>https://seumarketbr.com.br/blog/a-logica-por-tras-do-varejo-autonomo-em-condominios</link>
+      <description>A rotina nas grandes cidades brasileiras impõe um ritmo acelerado que muitas vezes colide com as necessidades básicas de consumo. A necessidade de comprar um item esquecido na lista de compras, como o</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-logica-por-tras-do-varejo-autonomo-em-condominios</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A segurança como pilar do varejo autônomo em condomínios</title>
       <link>https://seumarketbr.com.br/blog/a-seguranca-como-pilar-do-varejo-autonomo-em-condominios</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-dos-condominios-2</link>
       <description>Pequenos pontos de venda 24 horas sem atendentes permitem que moradores comprem itens do dia a dia sem sair do prédio, reduzindo custos e eliminando filas.</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-dos-condominios-2</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O novo ritmo das compras nos condomínios</title>
-      <link>https://seumarketbr.com.br/blog/o-novo-ritmo-das-compras-nos-condominios</link>
-      <description>A rotina de quem mora em condomínios residenciais mudou de forma silenciosa nos últimos anos. O que antes exigia deslocamento até a padaria da esquina ou ao supermercado mais próximo agora pode ser re</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-novo-ritmo-das-compras-nos-condominios</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
