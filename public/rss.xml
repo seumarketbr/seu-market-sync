@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:24:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:03:54 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A decisão de onde morar deixou de ser definida apenas pela localização, pela metragem ou pelo número</title>
+      <link>https://seumarketbr.com.br/blog/a-decisao-de-onde-morar-deixou-de-ser-definida-apenas-pela-localizacao-pela-metr</link>
+      <description>A decisão de onde morar deixou de ser definida apenas pela localização, pela metragem ou pelo número de quartos. Nos últimos anos, a infraestrutura interna do condomínio ganhou peso equivalente ou até</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-onde-morar-deixou-de-ser-definida-apenas-pela-localizacao-pela-metr</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Transformação dos Condomínios: Valorização de Espaços e Conveniência</title>
       <link>https://seumarketbr.com.br/blog/a-transformacao-dos-condominios-valorizacao-de-espacos-e-conveniencia</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/a-transformacao-dos-habitos-de-pagamento-no-brasil-nos-ultimos-anos-redesenhou-c</link>
       <description>A transformação dos hábitos de pagamento no Brasil nos últimos anos redesenhou completamente a relação entre moradores e pontos de conveniência dentro de condomínios residenciais. O que antes dependia</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-transformacao-dos-habitos-de-pagamento-no-brasil-nos-ultimos-anos-redesenhou-c</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O cenário dos condomínios e a busca por novas receitas</title>
-      <link>https://seumarketbr.com.br/blog/o-cenario-dos-condominios-e-a-busca-por-novas-receitas</link>
-      <description>A gestão de um condomínio contemporâneo vai muito além da manutenção de áreas comuns e da cobrança de taxas, pois os síndicos precisam equilibrar a qualidade de vida dos moradores com a saúde financei</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-cenario-dos-condominios-e-a-busca-por-novas-receitas</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
