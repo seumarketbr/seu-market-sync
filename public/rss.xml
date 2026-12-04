@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:28:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:38:26 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dados em tempo real: o motor do varejo autônomo</title>
+      <link>https://seumarketbr.com.br/blog/dados-em-tempo-real-o-motor-do-varejo-autonomo</link>
+      <description>Em minimercados autônomos, o registro contínuo das compras permite decisões mais precisas sobre sortimento, reduzindo riscos e facilitando testes de novidades.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/dados-em-tempo-real-o-motor-do-varejo-autonomo</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Minimercado autônomo no condomínio: compras 24 h sem sair de casa</title>
       <link>https://seumarketbr.com.br/blog/minimercado-autonomo-no-condominio-compras-24-h-sem-sair-de-casa</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/a-nova-decisao-na-escolha-de-onde-morar</link>
       <description>Escolher onde morar já não é uma tarefa simples que se resume a localização, preço ou tamanho do imóvel. Hoje, os consumidores estão avaliando com muito mais atenção os amenities internos que um condo</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-nova-decisao-na-escolha-de-onde-morar</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A sustentabilidade deixou de ser um conceito restrito a relatórios corporativos ou discussões acadêm</title>
-      <link>https://seumarketbr.com.br/blog/a-sustentabilidade-deixou-de-ser-um-conceito-restrito-a-relatorios-corporativos-</link>
-      <description>A sustentabilidade deixou de ser um conceito restrito a relatórios corporativos ou discussões acadêmicas para se tornar uma exigência concreta no cotidiano das pessoas. No centro das grandes cidades b</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-sustentabilidade-deixou-de-ser-um-conceito-restrito-a-relatorios-corporativos-</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
