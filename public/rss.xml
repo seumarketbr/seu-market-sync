@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:42:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:28:58 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minimercado autônomo no condomínio: compras 24 h sem sair de casa</title>
+      <link>https://seumarketbr.com.br/blog/minimercado-autonomo-no-condominio-compras-24-h-sem-sair-de-casa</link>
+      <description>O artigo explica como um minimercado autônomo instalado dentro do condomínio oferece conveniência, segurança e agilidade ao permitir que moradores comprem a qualquer hora sem precisar sair do prédio.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercado-autonomo-no-condominio-compras-24-h-sem-sair-de-casa</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Entendendo o cenário dos minimercados autônomos</title>
       <link>https://seumarketbr.com.br/blog/entendendo-o-cenario-dos-minimercados-autonomos</link>
@@ -357,13 +364,6 @@
       <description>A sustentabilidade deixou de ser um conceito restrito a relatórios corporativos ou discussões acadêmicas para se tornar uma exigência concreta no cotidiano das pessoas. No centro das grandes cidades b</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-sustentabilidade-deixou-de-ser-um-conceito-restrito-a-relatorios-corporativos-</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A decisão de instalar um minimercado autônomo em um condomínio costuma passar pela mesa do síndico c</title>
-      <link>https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-passar-pe</link>
-      <description>A decisão de instalar um minimercado autônomo em um condomínio costuma passar pela mesa do síndico como um tema que mistura expectativa de valorização do empreendimento com uma dose natural de cautela</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-passar-pe</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
