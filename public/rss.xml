@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:38:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:59:35 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minimercados autônomos transformam a rotina de compras nos condomínios</title>
+      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-de-compras-nos-condominios</link>
+      <description>A proximidade e a tecnologia de monitoramento permitem que moradores comprem itens essenciais a qualquer hora, sem precisar de funcionários presenciais.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-de-compras-nos-condominios</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Minimercados autônomos transformam a rotina nos condomínios</title>
       <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios-1</link>
@@ -357,13 +364,6 @@
       <description>A decisão de instalar um minimercado autônomo em um condomínio costuma chegar à pauta da assembleia depois que moradores começam a relatar a conveniência de encontrar itens essenciais a poucos metros </description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-chegar-a-</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O desafio de montar o sortimento certo para o varejo autônomo em condomínios</title>
-      <link>https://seumarketbr.com.br/blog/o-desafio-de-montar-o-sortimento-certo-para-o-varejo-autonomo-em-condominios</link>
-      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais trouxe uma nova dinâmica para o varejo de proximidade no Brasil, pois esse modelo opera na interseção entre a conveniência extr</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-desafio-de-montar-o-sortimento-certo-para-o-varejo-autonomo-em-condominios</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
