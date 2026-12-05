@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:43:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:08:03 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minimercados autônomos transformam a rotina nos condomínios</title>
+      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios-1</link>
+      <description>A expansão de pontos de venda self‑checkout dentro de áreas residenciais oferece compras 24 horas, elimina deslocamentos a supermercados e exige planejamento cuidadoso do espaço para manter variedade e circulação.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios-1</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Dados em tempo real: o motor do varejo autônomo</title>
       <link>https://seumarketbr.com.br/blog/dados-em-tempo-real-o-motor-do-varejo-autonomo</link>
@@ -356,13 +363,6 @@
       <link>https://seumarketbr.com.br/blog/o-movimento-de-levar-pontos-de-venda-para-dentro-dos-condominios-deixou-de-ser-u</link>
       <description>O movimento de levar pontos de venda para dentro dos condomínios deixou de ser uma novidade experimental e tornou-se uma peça central na rotina de milhares de moradores nas grandes cidades brasileiras</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-movimento-de-levar-pontos-de-venda-para-dentro-dos-condominios-deixou-de-ser-u</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O movimento de transformação dos espaços comuns em condomínios residenciais ganhou uma nova camada d</title>
-      <link>https://seumarketbr.com.br/blog/o-movimento-de-transformacao-dos-espacos-comuns-em-condominios-residenciais-ganh</link>
-      <description>O movimento de transformação dos espaços comuns em condomínios residenciais ganhou uma nova camada de complexidade nos últimos anos, deixando de se restringir a academias reformadas ou salões de festa</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-movimento-de-transformacao-dos-espacos-comuns-em-condominios-residenciais-ganh</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
