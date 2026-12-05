@@ -1,11 +1,12 @@
-import os, json, urllib.request, urllib.error, urllib.parse, sys, random, re, unicodedata
+import os, json, urllib.request, urllib.error, sys, random, re, unicodedata
 from datetime import datetime, timezone
+from image_search import search_pexels_image
 
 now = datetime.now(timezone.utc)
 today = now.strftime("%Y-%m-%d")
 hour = now.hour
 api_key = os.environ["OPENROUTER_API_KEY"]
-unsplash_key = os.environ.get("UNSPLASH_ACCESS_KEY", "")
+pexels_key = os.environ.get("PEXELS_API_KEY", "")
 
 SEU_MARKET_BR_FACTS = """
 O Seu Market BR é uma empresa brasileira que atua com minimercados autônomos 24 horas em condomínios.
@@ -19,7 +20,7 @@ O suporte é realizado via WhatsApp.
 Site oficial e único link permitido: https://seumarketbr.com.br
 """
 
-UNSPLASH_QUERIES = {
+PEXELS_QUERIES = {
     "mercado_autonomo": "self service mini market convenience store interior",
     "sindico": "condominium building manager professional",
     "tecnologia": "digital payment kiosk touchscreen technology",
@@ -31,7 +32,7 @@ UNSPLASH_QUERIES = {
     "valorizacao": "luxury residential building exterior architecture",
     "sustentabilidade": "sustainable modern building green architecture",
 }
-DEFAULT_UNSPLASH_QUERY = "modern convenience store interior clean"
+DEFAULT_PEXELS_QUERY = "modern convenience store interior clean"
 
 TOPICOS_OPERACIONAL = [
     ("mercado_autonomo", "Como funciona um minimercado autônomo 24h instalado dentro de um condomínio residencial: como o morador acessa, faz o pagamento self-checkout, como funciona a reposição e qual a diferença para um mercado comum."),
@@ -89,36 +90,6 @@ def title_to_slug(title: str) -> str:
     return title[:80]
 
 
-def buscar_imagem_unsplash(query: str, fallback: str = DEFAULT_UNSPLASH_QUERY) -> str:
-    if not unsplash_key:
-        print("  [Unsplash] UNSPLASH_ACCESS_KEY nao definida, pulando.")
-        return ""
-    for q in [query, fallback]:
-        try:
-            encoded = urllib.parse.quote(q)
-            url = f"https://api.unsplash.com/search/photos?query={encoded}&per_page=15&orientation=landscape&content_filter=high"
-            req = urllib.request.Request(url, headers={
-                "Authorization": f"Client-ID {unsplash_key}",
-                "Accept-Version": "v1"
-            })
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                data = json.loads(resp.read())
-                results = data.get("results", [])
-                if results:
-                    photo = random.choice(results)
-                    img_url = (
-                        photo.get("urls", {}).get("full")
-                        or photo.get("urls", {}).get("regular")
-                        or ""
-                    )
-                    if img_url:
-                        print(f"  [Unsplash] Imagem encontrada para '{q}': {img_url[:80]}...")
-                        return img_url
-        except Exception as e:
-            print(f"  [Unsplash] Erro na query '{q}': {e}")
-    return ""
-
-
 def chamar_api(messages, max_tokens=4000):
     MODELS = [
         "google/gemma-4-31b-it:free",
@@ -174,13 +145,20 @@ def chamar_api(messages, max_tokens=4000):
 
 
 print("=" * 60)
-print("ETAPA 1: Buscando imagem no Unsplash...")
-unsplash_query = UNSPLASH_QUERIES.get(image_key, DEFAULT_UNSPLASH_QUERY)
-cover_image = buscar_imagem_unsplash(unsplash_query)
-if cover_image:
-    print(f"Imagem Unsplash OK")
-else:
-    print("Unsplash nao retornou imagem, post ficara sem capa.")
+print("ETAPA 1: Buscando imagem no Pexels...")
+pexels_query = PEXELS_QUERIES.get(image_key, DEFAULT_PEXELS_QUERY)
+try:
+    cover = search_pexels_image(pexels_query, pexels_key, DEFAULT_PEXELS_QUERY)
+except RuntimeError as error:
+    print(f"ERRO: {error}")
+    sys.exit(1)
+
+if not cover:
+    print("ERRO: Pexels nao retornou imagem; cancelando para nao salvar artigo sem capa.")
+    sys.exit(1)
+
+cover_image = cover["image_url"]
+print(f"Imagem Pexels OK: {cover_image[:80]}...")
 
 
 print("\n" + "=" * 60)
@@ -340,6 +318,8 @@ post = {
     "readingTime": reading_time,
     "featured": False,
     "coverImage": cover_image,
+    "coverImagePhotographer": cover["photographer"],
+    "coverImageSourceUrl": cover["source_url"],
     "tags": tags,
 }
 

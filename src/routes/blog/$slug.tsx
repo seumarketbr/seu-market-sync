@@ -93,6 +93,16 @@ function BlogPostPage() {
             className="w-full h-full object-cover opacity-70"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy-deep/40 to-transparent" />
+          {post.coverImagePhotographer && post.coverImageSourceUrl && (
+            <a
+              href={post.coverImageSourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-4 right-4 z-10 rounded bg-black/60 px-3 py-1.5 text-xs text-white/90 hover:text-white"
+            >
+              Photo by {post.coverImagePhotographer} on Pexels
+            </a>
+          )}
         </div>
       )}
 

@@ -22,3 +22,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Blog cover images
+
+The post generator and the manual `Atualizar Imagens dos Posts` workflow use the Pexels API. Add a repository Actions secret named `PEXELS_API_KEY` before running either workflow. The manual workflow fills only posts that do not already have a cover; new posts stop before publication if Pexels cannot provide an image.

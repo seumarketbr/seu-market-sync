@@ -11,6 +11,8 @@ export interface BlogPost {
   date: string; // ISO
   readingTime: number;
   coverImage: string;
+  coverImagePhotographer?: string;
+  coverImageSourceUrl?: string;
   author: string;
   content: string; // Markdown string
   tags: string[];
