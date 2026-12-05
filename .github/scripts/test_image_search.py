@@ -39,6 +39,7 @@ class SearchPexelsImageTests(unittest.TestCase):
 
         request = urlopen.call_args.args[0]
         self.assertEqual(request.get_header("Authorization"), "test-key")
+        self.assertIn("SeuMarketBRBlog", request.get_header("User-agent"))
         self.assertEqual(result["image_url"], "https://images.pexels.com/photo.jpg")
         self.assertEqual(result["photographer"], "Jane Doe")
         self.assertEqual(result["source_url"], "https://www.pexels.com/photo/example/")

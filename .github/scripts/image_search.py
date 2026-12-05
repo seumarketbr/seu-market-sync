@@ -26,7 +26,11 @@ def search_pexels_image(
         })
         request = urllib.request.Request(
             f"{PEXELS_SEARCH_URL}?{params}",
-            headers={"Authorization": api_key, "Accept": "application/json"},
+            headers={
+                "Authorization": api_key,
+                "Accept": "application/json",
+                "User-Agent": "SeuMarketBRBlog/1.0 (+https://www.seumarketbr.com.br)",
+            },
         )
 
         try:
