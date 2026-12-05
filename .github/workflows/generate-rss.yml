@@ -24,6 +24,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Generate blog manifest
+        run: python .github/scripts/generate_manifest.py
+
       - name: Generate RSS feed
         run: python .github/scripts/generate_rss.py
 
@@ -31,6 +34,6 @@ jobs:
         run: |
           git config --local user.email "seumarketbr@gmail.com"
           git config --local user.name "seumarketbr"
-          git add public/rss.xml
-          git diff --cached --quiet || git commit -m "Update RSS feed with all posts [skip ci]"
+          git add public/blog-posts/manifest.json public/rss.xml
+          git diff --cached --quiet || git commit -m "Update RSS feed with all posts"
           git push

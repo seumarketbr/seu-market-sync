@@ -43,6 +43,9 @@ jobs:
           TOPIC: ${{ github.event.inputs.topic }}
           FORCE: ${{ github.event.inputs.force }}
 
+      - name: Generate blog manifest
+        run: python .github/scripts/generate_manifest.py
+
       - name: Generate RSS feed
         run: python .github/scripts/generate_rss.py
 
@@ -50,8 +53,8 @@ jobs:
         run: |
           git config --local user.email "seumarketbr@gmail.com"
           git config --local user.name "seumarketbr"
-          git add public/blog-posts/*.json public/rss.xml
-          git diff --cached --quiet || git commit -m "Add new post and update RSS [skip ci]"
+          git add public/blog-posts/*.json public/blog-posts/manifest.json public/rss.xml
+          git diff --cached --quiet || git commit -m "Add new post and update RSS"
           git push
 
       - name: Disparar deploy no Cloudflare
