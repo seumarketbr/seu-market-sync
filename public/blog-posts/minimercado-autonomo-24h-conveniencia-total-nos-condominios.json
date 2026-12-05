@@ -9,10 +9,12 @@
   "date": "2026-10-23",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/40747787/pexels-photo-40747787.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Osman İçli",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-urban-apartment-buildings-with-balconies-40747787/"
 }

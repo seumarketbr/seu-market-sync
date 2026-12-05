@@ -9,10 +9,12 @@
   "date": "2026-11-05",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7990620/pexels-photo-7990620.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Ivan S",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/pregnant-woman-holding-basket-with-groceries-7990620/"
 }

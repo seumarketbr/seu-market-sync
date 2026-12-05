@@ -9,12 +9,14 @@
   "date": "2026-11-24",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/39234009/pexels-photo-39234009.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "modelos",
     "espaço",
     "compact",
     "smart",
     "prime"
-  ]
+  ],
+  "coverImagePhotographer": "Andrew Patrick Photo",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-urban-apartment-complex-architecture-39234009/"
 }

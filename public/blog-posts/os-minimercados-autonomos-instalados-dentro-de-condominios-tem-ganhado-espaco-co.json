@@ -9,10 +9,12 @@
   "date": "2026-10-01",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7879858/pexels-photo-7879858.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Tima Miroshnichenko",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-person-holding-brown-basket-with-vegetables-7879858/"
 }

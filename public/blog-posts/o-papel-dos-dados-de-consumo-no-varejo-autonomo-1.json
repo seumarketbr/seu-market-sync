@@ -9,10 +9,12 @@
   "date": "2026-11-17",
   "readingTime": 3,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/12935049/pexels-photo-12935049.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "iMin Technology",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/person-scanning-qr-code-on-jar-of-pickles-12935049/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-10-04",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7735233/pexels-photo-7735233.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Marcus Lenk",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/low-angle-shot-of-apartment-buildings-7735233/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-10-11",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/5699213/pexels-photo-5699213.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "RDNE Stock project",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/woman-lets-another-woman-go-first-to-the-shop-5699213/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-10-04",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/34357798/pexels-photo-34357798.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Paolo Sanchez",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/cozy-corner-of-an-asian-grocery-store-interior-34357798/"
 }

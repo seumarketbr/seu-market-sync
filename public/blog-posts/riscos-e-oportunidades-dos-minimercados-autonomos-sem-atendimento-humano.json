@@ -9,10 +9,12 @@
   "date": "2026-10-19",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/33415138/pexels-photo-33415138.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Gül Işık",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/colorful-kodak-storefront-at-night-in-south-korea-33415138/"
 }

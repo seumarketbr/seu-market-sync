@@ -9,10 +9,12 @@
   "date": "2026-10-28",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/5239809/pexels-photo-5239809.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "kaboompics",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-person-using-a-smartwatch-for-payment-5239809/"
 }

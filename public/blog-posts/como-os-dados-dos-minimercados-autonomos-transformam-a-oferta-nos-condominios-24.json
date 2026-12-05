@@ -9,10 +9,12 @@
   "date": "2026-10-07",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/36730435/pexels-photo-36730435.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Vitaly Gariev",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/fashion-retail-employee-using-digital-tablet-in-clothing-store-36730435/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-09-25",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/14660459/pexels-photo-14660459.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "fei wang",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/green-trees-near-the-buildings-14660459/"
 }

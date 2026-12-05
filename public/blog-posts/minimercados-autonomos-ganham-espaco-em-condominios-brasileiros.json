@@ -9,12 +9,14 @@
   "date": "2026-11-06",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/33234792/pexels-photo-33234792.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "modelos",
     "espaço",
     "compact",
     "smart",
     "prime"
-  ]
+  ],
+  "coverImagePhotographer": "Vinny Anugraha",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-urban-high-rise-apartments-under-blue-sky-33234792/"
 }

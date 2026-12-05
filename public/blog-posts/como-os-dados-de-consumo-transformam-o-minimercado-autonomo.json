@@ -9,10 +9,12 @@
   "date": "2026-10-09",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Tiger Lily",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/workers-walking-along-aisle-in-warehouse-4487383/"
 }

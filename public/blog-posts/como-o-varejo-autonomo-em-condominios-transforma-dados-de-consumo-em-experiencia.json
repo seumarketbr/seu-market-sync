@@ -9,10 +9,12 @@
   "date": "2026-11-18",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7879858/pexels-photo-7879858.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Tima Miroshnichenko",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-person-holding-brown-basket-with-vegetables-7879858/"
 }

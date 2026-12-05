@@ -9,10 +9,12 @@
   "date": "2026-11-27",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "conveniência",
     "produtos",
     "24 horas"
-  ]
+  ],
+  "coverImagePhotographer": "Jan van der Wolf",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/geometric-pattern-with-balconies-19263207/"
 }

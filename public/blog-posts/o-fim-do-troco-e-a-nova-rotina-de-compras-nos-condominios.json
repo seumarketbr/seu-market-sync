@@ -9,10 +9,12 @@
   "date": "2026-10-25",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7621382/pexels-photo-7621382.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "Ivan S",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-terminal-7621382/"
 }

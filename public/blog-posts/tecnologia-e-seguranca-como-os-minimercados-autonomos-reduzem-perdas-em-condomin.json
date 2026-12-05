@@ -9,10 +9,12 @@
   "date": "2026-10-15",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/19782580/pexels-photo-19782580.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Star Zhang",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/surveillance-cameras-in-city-19782580/"
 }

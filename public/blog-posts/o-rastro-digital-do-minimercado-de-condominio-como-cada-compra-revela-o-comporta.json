@@ -9,10 +9,12 @@
   "date": "2026-10-29",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Anya Richter",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/person-selecting-fresh-produce-in-grocery-store-33784467/"
 }

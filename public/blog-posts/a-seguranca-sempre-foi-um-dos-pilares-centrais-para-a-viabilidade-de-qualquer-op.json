@@ -9,10 +9,12 @@
   "date": "2026-11-19",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/17051853/pexels-photo-17051853.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Tony  Wu",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/interior-design-of-shopping-mall-17051853/"
 }

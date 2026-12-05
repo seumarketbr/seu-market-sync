@@ -9,10 +9,12 @@
   "date": "2026-11-28",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/36730608/pexels-photo-36730608.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Vitaly Gariev",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/two-women-taking-selfie-while-shopping-indoors-36730608/"
 }

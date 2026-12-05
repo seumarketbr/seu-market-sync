@@ -9,10 +9,12 @@
   "date": "2026-10-27",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/36771109/pexels-photo-36771109.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "conveniência",
     "produtos",
     "24 horas"
-  ]
+  ],
+  "coverImagePhotographer": "Talha Kılıç",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/night-view-of-a-convenience-store-in-uzbekistan-36771109/"
 }

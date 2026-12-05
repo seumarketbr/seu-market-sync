@@ -9,10 +9,12 @@
   "date": "2026-11-26",
   "readingTime": 10,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/16781258/pexels-photo-16781258.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Muneeb Babar",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/woman-working-at-cafe-at-night-16781258/"
 }

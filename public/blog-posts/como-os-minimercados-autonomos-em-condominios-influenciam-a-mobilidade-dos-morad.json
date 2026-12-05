@@ -9,10 +9,12 @@
   "date": "2026-09-25",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7990616/pexels-photo-7990616.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Ivan S",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/pregnant-woman-in-brown-coat-holding-basket-in-grocery-store-7990616/"
 }

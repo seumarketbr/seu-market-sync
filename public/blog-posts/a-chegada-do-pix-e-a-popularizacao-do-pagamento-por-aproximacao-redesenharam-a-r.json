@@ -9,10 +9,12 @@
   "date": "2026-11-07",
   "readingTime": 10,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/5242829/pexels-photo-5242829.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "Anna Tarazevich",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/close-up-of-a-barista-putting-a-card-to-a-payment-terminal-5242829/"
 }

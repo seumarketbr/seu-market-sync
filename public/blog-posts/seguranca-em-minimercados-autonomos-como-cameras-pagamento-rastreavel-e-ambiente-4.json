@@ -9,10 +9,12 @@
   "date": "2026-10-12",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/8311880/pexels-photo-8311880.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Ron Lach",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-two-women-doing-shopping-8311880/"
 }

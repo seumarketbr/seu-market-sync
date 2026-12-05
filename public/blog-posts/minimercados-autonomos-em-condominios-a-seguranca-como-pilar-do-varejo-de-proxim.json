@@ -9,10 +9,12 @@
   "date": "2026-11-19",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/5966513/pexels-photo-5966513.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Atypeek Dgn",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-equipment-for-video-surveillance-on-wall-5966513/"
 }

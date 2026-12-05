@@ -9,10 +9,12 @@
   "date": "2026-12-04",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/16914763/pexels-photo-16914763.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Jimmy Liao",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/commerical-street-in-taipei-taiwan-16914763/"
 }

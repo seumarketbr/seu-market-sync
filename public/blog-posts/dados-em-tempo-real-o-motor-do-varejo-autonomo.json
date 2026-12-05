@@ -9,10 +9,12 @@
   "date": "2026-12-04",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7879896/pexels-photo-7879896.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "Tima Miroshnichenko",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/person-holding-a-black-metal-wire-basket-with-potatoes-and-tomatoes-7879896/"
 }

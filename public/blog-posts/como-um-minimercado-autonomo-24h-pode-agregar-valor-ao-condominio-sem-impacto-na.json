@@ -9,10 +9,12 @@
   "date": "2026-10-11",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/33234792/pexels-photo-33234792.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "Vinny Anugraha",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-urban-high-rise-apartments-under-blue-sky-33234792/"
 }

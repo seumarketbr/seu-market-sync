@@ -9,10 +9,12 @@
   "date": "2026-09-28",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/21033174/pexels-photo-21033174.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Uiliam Nörnberg",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/people-shopping-at-market-stands-with-fruits-in-portugal-21033174/"
 }

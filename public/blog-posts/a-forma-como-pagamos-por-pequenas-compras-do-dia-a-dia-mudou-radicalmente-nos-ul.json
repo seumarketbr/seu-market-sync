@@ -9,10 +9,12 @@
   "date": "2026-10-24",
   "readingTime": 11,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/6925809/pexels-photo-6925809.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "Tom Tillhub",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/customer-paying-at-the-checkout-6925809/"
 }

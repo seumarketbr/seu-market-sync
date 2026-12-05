@@ -9,10 +9,12 @@
   "date": "2026-10-24",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/40069127/pexels-photo-40069127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "Clément Proust",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/stocked-grocery-store-aisle-in-tadoussac-40069127/"
 }

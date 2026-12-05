@@ -9,10 +9,12 @@
   "date": "2026-10-17",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/38527765/pexels-photo-38527765.png?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Phát Trương",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-glass-apartment-building-exterior-38527765/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-10-26",
   "readingTime": 12,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/4968635/pexels-photo-4968635.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "kaboompics",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/making-a-payment-with-a-debit-card-4968635/"
 }
