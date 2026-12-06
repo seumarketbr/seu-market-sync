@@ -7,6 +7,7 @@ from article_generation_helpers import (
     fallback_article_title,
     fallback_excerpt,
     infer_topic_metadata,
+    normalize_article_punctuation,
 )
 
 now = datetime.now(timezone.utc)
@@ -138,6 +139,7 @@ def chamar_api(messages, max_tokens=4000, min_words=0, min_sections=0):
                     print(f"  [{model}] Resposta curta demais, pulando.")
                     break
                 if min_words or min_sections:
+                    raw = normalize_article_punctuation(raw)
                     issues = article_quality_issues(raw, min_words, min_sections)
                     if issues:
                         print(f"  [{model}] Artigo incompleto: {'; '.join(issues)}.")

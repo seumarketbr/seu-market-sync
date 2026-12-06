@@ -5,6 +5,7 @@ from article_generation_helpers import (
     fallback_article_title,
     fallback_excerpt,
     infer_topic_metadata,
+    normalize_article_punctuation,
 )
 
 
@@ -75,6 +76,12 @@ class ArticleGenerationHelperTests(unittest.TestCase):
         self.assertEqual(
             fallback_excerpt(content),
             "A forma de pagar mudou a rotina dos moradores.",
+        )
+
+    def test_normalizes_em_and_en_dashes_to_commas(self):
+        self.assertEqual(
+            normalize_article_punctuation("conceito — explicação – complemento"),
+            "conceito, explicação, complemento",
         )
 
 

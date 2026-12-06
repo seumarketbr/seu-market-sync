@@ -61,6 +61,10 @@ def fallback_excerpt(content: str, max_length: int = 200) -> str:
     return f"{prefix or excerpt[: max_length - 3]}..."
 
 
+def normalize_article_punctuation(content: str) -> str:
+    return re.sub(r"\s*[—–]\s*", ", ", content)
+
+
 def article_quality_issues(
     content: str, min_words: int = 1200, min_sections: int = 4
 ) -> list[str]:
