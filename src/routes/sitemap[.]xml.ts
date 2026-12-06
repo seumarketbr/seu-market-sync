@@ -34,6 +34,9 @@ export const Route = createFileRoute("/sitemap.xml")({
         const entries: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
           { path: "/blog", changefreq: "weekly", priority: "0.8" },
+          { path: "/termos-de-uso", changefreq: "yearly", priority: "0.3" },
+          { path: "/politica-de-privacidade", changefreq: "yearly", priority: "0.3" },
+          { path: "/privacidade-e-seguranca", changefreq: "yearly", priority: "0.3" },
           ...dynamicEntries,
           ...BLOG_POSTS.map((p) => ({
             path: `/blog/${p.slug}`,
