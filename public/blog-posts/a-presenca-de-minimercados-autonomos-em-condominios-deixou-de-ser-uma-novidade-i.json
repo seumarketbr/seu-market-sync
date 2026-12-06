@@ -9,10 +9,12 @@
   "date": "2026-10-29",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/40061270/pexels-photo-40061270.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "síndico",
     "gestão condominial",
     "assembleia"
-  ]
+  ],
+  "coverImagePhotographer": "Eren Arıcı",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-residential-buildings-in-golbasi-ankara-40061270/"
 }

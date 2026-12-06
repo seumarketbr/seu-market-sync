@@ -9,10 +9,12 @@
   "date": "2026-10-17",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/32822405/pexels-photo-32822405.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Amar  Preciado",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/cozy-camera-store-interior-display-32822405/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-09-26",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/27452443/pexels-photo-27452443.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Andrew Patrick Photo",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-large-shopping-mall-with-escalators-and-glass-doors-27452443/"
 }

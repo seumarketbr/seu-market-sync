@@ -9,10 +9,12 @@
   "date": "2026-11-02",
   "readingTime": 10,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/9122014/pexels-photo-9122014.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "tecnologia",
     "acesso digital",
     "pagamento"
-  ]
+  ],
+  "coverImagePhotographer": "Towfiqu barbhuiya",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/contactless-payment-with-credit-card-9122014/"
 }

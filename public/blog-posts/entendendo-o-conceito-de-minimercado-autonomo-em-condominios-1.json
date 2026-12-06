@@ -9,10 +9,12 @@
   "date": "2026-12-02",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/40065489/pexels-photo-40065489.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "implantação",
     "instalação",
     "sem custo"
-  ]
+  ],
+  "coverImagePhotographer": "Jan van der Wolf",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-apartment-building-in-delft-with-glass-balconies-40065489/"
 }

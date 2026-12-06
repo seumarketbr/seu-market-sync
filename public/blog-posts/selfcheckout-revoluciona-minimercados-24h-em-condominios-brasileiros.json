@@ -9,10 +9,12 @@
   "date": "2026-10-11",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/5403840/pexels-photo-5403840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Thomas Plets",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/brown-and-white-apartment-building-5403840/"
 }

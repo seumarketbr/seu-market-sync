@@ -9,10 +9,12 @@
   "date": "2026-10-07",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/4177709/pexels-photo-4177709.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "R F",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/woman-buying-groceries-in-a-convenience-store-4177709/"
 }

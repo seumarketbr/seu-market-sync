@@ -9,10 +9,12 @@
   "date": "2026-11-03",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/23325481/pexels-photo-23325481.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Elina Volkova",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/cameras-in-window-display-23325481/"
 }

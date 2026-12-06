@@ -1,74 +1,92 @@
-"""Atualiza o coverImage dos posts existentes usando a API do Unsplash."""
-import os, json, urllib.request, urllib.parse, random, sys
+import glob
+import json
+import os
+import sys
 
-unsplash_key = os.environ.get("UNSPLASH_ACCESS_KEY", "")
-if not unsplash_key:
-    print("ERRO: UNSPLASH_ACCESS_KEY nao definida.")
-    sys.exit(1)
+from image_search import search_pexels_image
 
-# Mapa: slug -> query Unsplash
-POSTS_TO_UPDATE = {
-    "dados-de-consumo-e-mix-de-produtos-nos-minimercados-autonomos": "retail analytics dashboard data",
-    "minimercados-24h-autonomos-revolucionam-o-consumo-nos-condominios": "sustainable modern building architecture",
-    "post-2026-08-19-17": "condominium building manager professional",
-    "minimercados-autonomos-24h-a-revolucao-do-pix-e-do-pagamento-por-aproximacao-nos": "digital payment touchscreen technology",
-}
-FALLBACK_QUERY = "convenience store interior modern"
+PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "")
 
 
-def buscar_imagem_unsplash(query: str) -> str:
-    for q in [query, FALLBACK_QUERY]:
+def build_query(post: dict) -> str:
+    tags = post.get("tags", [])
+    if not isinstance(tags, list):
+        tags = []
+    topic = " ".join(
+        [str(post.get("title", "")), str(post.get("category", ""))]
+        + [str(tag) for tag in tags]
+    ).lower()
+
+    if any(term in topic for term in ("seguran", "câmera", "camera")):
+        return "security cameras modern retail store"
+    if any(term in topic for term in ("pagamento", "pix", "payment", "cartão")):
+        return "digital contactless payment retail"
+    if any(term in topic for term in ("sustent", "mobilidade", "deslocamento")):
+        return "sustainable urban grocery shopping"
+    if any(term in topic for term in ("dados", "data", "analytics", "estoque")):
+        return "retail data analytics inventory"
+    if any(term in topic for term in ("síndico", "sindico", "condomínio", "condominio")):
+        return "modern condominium apartment building"
+    if any(term in topic for term in ("tecnologia", "technology", "digital")):
+        return "smart retail technology store"
+    return "modern convenience store interior"
+
+
+def find_missing_covers(post_files: list) -> list:
+    missing_covers = []
+    for filepath in post_files:
+        with open(filepath, "r", encoding="utf-8") as file:
+            post = json.load(file)
+        if not isinstance(post, dict) or not post.get("slug"):
+            continue
+        if not str(post.get("coverImage", "")).strip():
+            missing_covers.append((filepath, post))
+    return missing_covers
+
+
+def main():
+    post_files = sorted(glob.glob("public/blog-posts/*.json"))
+    missing_covers = find_missing_covers(post_files)
+
+    if not missing_covers:
+        print("Todos os artigos ja possuem imagem de capa.")
+        return
+
+    if not PEXELS_API_KEY:
+        print("ERRO: Configure PEXELS_API_KEY em Settings > Secrets and variables > Actions.")
+        sys.exit(1)
+
+    updated = 0
+    unmatched = 0
+    for filepath, post in missing_covers:
+        slug = post.get("slug") or os.path.splitext(os.path.basename(filepath))[0]
+        query = build_query(post)
+        print(f"\n[{slug}] Buscando: {query}")
+
         try:
-            encoded = urllib.parse.quote(q)
-            url = f"https://api.unsplash.com/search/photos?query={encoded}&per_page=15&orientation=landscape&content_filter=high"
-            req = urllib.request.Request(url, headers={
-                "Authorization": f"Client-ID {unsplash_key}",
-                "Accept-Version": "v1"
-            })
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                data = json.loads(resp.read())
-                results = data.get("results", [])
-                if results:
-                    photo = random.choice(results)
-                    img_url = (
-                        photo.get("urls", {}).get("full")
-                        or photo.get("urls", {}).get("regular")
-                        or ""
-                    )
-                    if img_url:
-                        print(f"  [OK] '{q[:50]}' -> {img_url[:70]}...")
-                        return img_url
-        except Exception as e:
-            print(f"  [ERRO] query '{q}': {e}")
-    return ""
+            cover = search_pexels_image(query, PEXELS_API_KEY)
+        except RuntimeError as error:
+            print(f"ERRO: {error}")
+            sys.exit(1)
+
+        if not cover:
+            print("  [SKIP] Nenhuma imagem encontrada; artigo continua sem alteracao.")
+            unmatched += 1
+            continue
+
+        post["coverImage"] = cover["image_url"]
+        post["coverImagePhotographer"] = cover["photographer"]
+        post["coverImageSourceUrl"] = cover["source_url"]
+
+        with open(filepath, "w", encoding="utf-8") as file:
+            json.dump(post, file, ensure_ascii=False, indent=2)
+
+        print(f"  [OK] Credito: {cover['photographer']} / Pexels")
+        updated += 1
+
+    print(f"\nTotal atualizado: {updated}/{len(missing_covers)} artigos")
+    print(f"Sem resultado: {unmatched}")
 
 
-updated = 0
-for slug, query in POSTS_TO_UPDATE.items():
-    filepath = f"public/blog-posts/{slug}.json"
-    if not os.path.exists(filepath):
-        print(f"[SKIP] {slug} - arquivo nao encontrado")
-        continue
-
-    with open(filepath, "r", encoding="utf-8") as f:
-        post = json.load(f)
-
-    print(f"\n[{slug[:55]}]")
-    new_image = buscar_imagem_unsplash(query)
-    if not new_image:
-        print(f"  [SKIP] Nenhuma imagem encontrada, mantendo atual.")
-        continue
-
-    old_image = post.get("coverImage", "")
-    post["coverImage"] = new_image
-
-    with open(filepath, "w", encoding="utf-8") as f:
-        json.dump(post, f, ensure_ascii=False, indent=2)
-
-    print(f"  [ATUALIZADO]")
-    print(f"  Antes:  {old_image[:70]}...")
-    print(f"  Depois: {new_image[:70]}...")
-    updated += 1
-
-print(f"\n{'='*50}")
-print(f"Total atualizado: {updated}/{len(POSTS_TO_UPDATE)} posts")
+if __name__ == "__main__":
+    main()

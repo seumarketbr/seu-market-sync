@@ -77,12 +77,17 @@ function BlogIndex() {
               className="group block mb-12 rounded-3xl overflow-hidden border border-border bg-card hover:shadow-elevated hover:-translate-y-1 transition-all lg:grid lg:grid-cols-2"
             >
               {featured.coverImage && (
-                <div className="aspect-video lg:aspect-auto overflow-hidden bg-navy">
+                <div className="relative aspect-video lg:aspect-auto overflow-hidden bg-navy">
                   <img
                     src={featured.coverImage}
                     alt={featured.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
+                  {featured.coverImagePhotographer && (
+                    <span className="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white/90">
+                      Photo by {featured.coverImagePhotographer} on Pexels
+                    </span>
+                  )}
                 </div>
               )}
               <div className="p-8 lg:p-12 flex flex-col justify-center">
@@ -118,13 +123,18 @@ function BlogIndex() {
                   className="group flex flex-col rounded-2xl overflow-hidden border border-border bg-card hover:shadow-elevated hover:-translate-y-1 transition-all"
                 >
                   {post.coverImage && (
-                    <div className="aspect-video overflow-hidden bg-navy">
+                    <div className="relative aspect-video overflow-hidden bg-navy">
                       <img
                         src={post.coverImage}
                         alt={post.title}
                         loading="lazy"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                       />
+                      {post.coverImagePhotographer && (
+                        <span className="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white/90">
+                          Photo by {post.coverImagePhotographer} on Pexels
+                        </span>
+                      )}
                     </div>
                   )}
                   <div className="p-6 flex flex-col flex-1">

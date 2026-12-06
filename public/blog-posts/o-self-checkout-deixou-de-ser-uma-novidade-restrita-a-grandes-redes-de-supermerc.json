@@ -9,10 +9,12 @@
   "date": "2026-10-25",
   "readingTime": 9,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/3423860/pexels-photo-3423860.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "mercado autônomo",
     "self-checkout",
     "conveniência"
-  ]
+  ],
+  "coverImagePhotographer": "Aleksandar Pasaric",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/photo-of-supermarket-3423860/"
 }

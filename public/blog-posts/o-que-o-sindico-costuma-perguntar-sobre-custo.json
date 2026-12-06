@@ -9,10 +9,12 @@
   "date": "2026-11-15",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/38527765/pexels-photo-38527765.png?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "síndico",
     "gestão condominial",
     "assembleia"
-  ]
+  ],
+  "coverImagePhotographer": "Phát Trương",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-glass-apartment-building-exterior-38527765/"
 }

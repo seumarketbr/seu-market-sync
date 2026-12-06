@@ -9,10 +9,12 @@
   "date": "2026-11-11",
   "readingTime": 10,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/31681835/pexels-photo-31681835.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "síndico",
     "gestão condominial",
     "assembleia"
-  ]
+  ],
+  "coverImagePhotographer": "J-Steve Pham",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/high-rise-apartment-buildings-under-clear-sky-31681835/"
 }

@@ -6,6 +6,8 @@ Le todos os posts em public/blog-posts/*.json e gera public/rss.xml.
 - Gera XML por string para evitar atributos xmlns duplicados do ElementTree
 """
 
+from __future__ import annotations
+
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -66,7 +68,8 @@ def parse_post(file_path: Path, manifest: dict) -> dict | None:
         return None
 
     image_url = (
-        data.get("image")
+        data.get("coverImage")
+        or data.get("image")
         or data.get("imageUrl")
         or data.get("cover")
         or data.get("thumbnail")

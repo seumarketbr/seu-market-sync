@@ -9,10 +9,12 @@
   "date": "2026-11-18",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/15455017/pexels-photo-15455017.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Muhammmet BAYRAM",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/fruits-on-display-15455017/"
 }

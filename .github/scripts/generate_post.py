@@ -1,25 +1,26 @@
-import os, json, urllib.request, urllib.error, urllib.parse, sys, random, re, unicodedata
+import os, json, urllib.request, urllib.error, sys, random, re
+import time
 from datetime import datetime, timezone
+from image_search import search_pexels_image
+from article_generation_helpers import (
+    article_quality_issues,
+    fallback_article_title,
+    fallback_excerpt,
+    infer_topic_metadata,
+    normalize_article_punctuation,
+    title_to_slug,
+)
 
 now = datetime.now(timezone.utc)
 today = now.strftime("%Y-%m-%d")
 hour = now.hour
-api_key = os.environ["OPENROUTER_API_KEY"]
-unsplash_key = os.environ.get("UNSPLASH_ACCESS_KEY", "")
+api_key = os.environ.get("OPENROUTER_API_KEY", "")
+if not api_key:
+    print("ERRO: OPENROUTER_API_KEY nao definida.")
+    sys.exit(1)
+pexels_key = os.environ.get("PEXELS_API_KEY", "")
 
-SEU_MARKET_BR_FACTS = """
-O Seu Market BR é uma empresa brasileira que atua com minimercados autônomos 24 horas em condomínios.
-A operação utiliza modelo de self-checkout.
-Os meios de pagamento autorizados são Pix, crédito, débito e aproximação.
-A implantação para o condomínio é gratuita.
-Existem os seguintes modelos de estrutura: Compact (2x2m), Wall (3x1m), Smart (3x2m), Prime (4x2m).
-O Seu Market BR possui câmeras em nuvem.
-O Seu Market BR possui recursos de alertas de estoque.
-O suporte é realizado via WhatsApp.
-Site oficial e único link permitido: https://seumarketbr.com.br
-"""
-
-UNSPLASH_QUERIES = {
+PEXELS_QUERIES = {
     "mercado_autonomo": "self service mini market convenience store interior",
     "sindico": "condominium building manager professional",
     "tecnologia": "digital payment kiosk touchscreen technology",
@@ -31,7 +32,7 @@ UNSPLASH_QUERIES = {
     "valorizacao": "luxury residential building exterior architecture",
     "sustentabilidade": "sustainable modern building green architecture",
 }
-DEFAULT_UNSPLASH_QUERY = "modern convenience store interior clean"
+DEFAULT_PEXELS_QUERY = "modern convenience store interior clean"
 
 TOPICOS_OPERACIONAL = [
     ("mercado_autonomo", "Como funciona um minimercado autônomo 24h instalado dentro de um condomínio residencial: como o morador acessa, faz o pagamento self-checkout, como funciona a reposição e qual a diferença para um mercado comum."),
@@ -55,15 +56,20 @@ TOPICOS_TECNOLOGIA = [
     ("sustentabilidade", "Como minimercados autônomos em condomínios contribuem para hábitos mais sustentáveis: menos deslocamento e compras de proximidade."),
 ]
 
-pool = TOPICOS_OPERACIONAL if hour < 12 else (TOPICOS_SINDICO if hour < 19 else TOPICOS_TECNOLOGIA)
-image_key, topic = random.choice(pool)
-
-if pool == TOPICOS_OPERACIONAL:
-    category = random.choice(["Como funciona", "Guias"])
-elif pool == TOPICOS_SINDICO:
-    category = random.choice(["Gestão condominial", "Para síndicos"])
+requested_topic = os.environ.get("TOPIC", "").strip()
+if requested_topic:
+    topic = requested_topic
+    image_key, category = infer_topic_metadata(topic)
 else:
-    category = random.choice(["Tecnologia", "Sustentabilidade"])
+    pool = TOPICOS_OPERACIONAL if hour < 12 else (TOPICOS_SINDICO if hour < 19 else TOPICOS_TECNOLOGIA)
+    image_key, topic = random.choice(pool)
+
+    if pool == TOPICOS_OPERACIONAL:
+        category = random.choice(["Como funciona", "Guias"])
+    elif pool == TOPICOS_SINDICO:
+        category = random.choice(["Gestão condominial", "Para síndicos"])
+    else:
+        category = random.choice(["Tecnologia", "Sustentabilidade"])
 
 tags_map = {
     "mercado_autonomo": ["mercado autônomo", "self-checkout", "conveniência"],
@@ -80,50 +86,11 @@ tags_map = {
 tags = tags_map.get(image_key, ["mercado autônomo", "condomínio"])
 
 
-def title_to_slug(title: str) -> str:
-    title = unicodedata.normalize("NFD", title)
-    title = "".join(c for c in title if unicodedata.category(c) != "Mn")
-    title = title.lower()
-    title = re.sub(r"[^a-z0-9\s-]", "", title)
-    title = re.sub(r"[\s-]+", "-", title).strip("-")
-    return title[:80]
-
-
-def buscar_imagem_unsplash(query: str, fallback: str = DEFAULT_UNSPLASH_QUERY) -> str:
-    if not unsplash_key:
-        print("  [Unsplash] UNSPLASH_ACCESS_KEY nao definida, pulando.")
-        return ""
-    for q in [query, fallback]:
-        try:
-            encoded = urllib.parse.quote(q)
-            url = f"https://api.unsplash.com/search/photos?query={encoded}&per_page=15&orientation=landscape&content_filter=high"
-            req = urllib.request.Request(url, headers={
-                "Authorization": f"Client-ID {unsplash_key}",
-                "Accept-Version": "v1"
-            })
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                data = json.loads(resp.read())
-                results = data.get("results", [])
-                if results:
-                    photo = random.choice(results)
-                    img_url = (
-                        photo.get("urls", {}).get("full")
-                        or photo.get("urls", {}).get("regular")
-                        or ""
-                    )
-                    if img_url:
-                        print(f"  [Unsplash] Imagem encontrada para '{q}': {img_url[:80]}...")
-                        return img_url
-        except Exception as e:
-            print(f"  [Unsplash] Erro na query '{q}': {e}")
-    return ""
-
-
-def chamar_api(messages, max_tokens=4000):
+def chamar_api(messages, max_tokens=4000, min_words=0, min_sections=0):
     MODELS = [
         "google/gemma-4-31b-it:free",
-        "nvidia/nemotron-3-super-120b-a12b:free",
-        "nvidia/nemotron-3-nano-30b-a3b:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "nvidia/nemotron-3.5-super-vl:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "openrouter/free",
     ]
@@ -145,42 +112,70 @@ def chamar_api(messages, max_tokens=4000):
                 "X-Title": "Seu Market Blog"
             }
         )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read())
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read())
                 choices = data.get("choices", [])
                 if not choices:
                     print(f"  [{model}] Sem choices.")
-                    continue
+                    break
                 finish = choices[0].get("finish_reason", "")
                 msg = choices[0].get("message", {})
                 print(f"  [{model}] finish_reason: {finish}")
                 if finish == "length":
                     print(f"  [{model}] Truncado, tentando proximo.")
-                    continue
+                    break
                 raw = (msg.get("content") or msg.get("reasoning") or "").strip()
                 if len(raw) < 50:
                     print(f"  [{model}] Resposta curta demais, pulando.")
-                    continue
+                    break
+                if min_words or min_sections:
+                    raw = normalize_article_punctuation(raw)
+                    issues = article_quality_issues(raw, min_words, min_sections)
+                    if issues:
+                        print(f"  [{model}] Artigo incompleto: {'; '.join(issues)}.")
+                        break
                 print(f"  [{model}] OK ({len(raw)} chars)")
                 return raw, model
-        except urllib.error.HTTPError as e:
-            print(f"  [{model}] HTTPError {e.code}: {e.read().decode()[:200]}")
-        except urllib.error.URLError as e:
-            print(f"  [{model}] URLError: {e.reason}")
-        except Exception as e:
-            print(f"  [{model}] Erro: {type(e).__name__}: {e}")
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode("utf-8", errors="replace")[:200]
+                print(f"  [{model}] HTTPError {e.code}: {detail}")
+                if e.code != 429 and not 500 <= e.code < 600:
+                    break
+                if attempt < 2:
+                    retry_after = e.headers.get("Retry-After", "")
+                    try:
+                        delay = min(max(int(retry_after), 1), 20)
+                    except (TypeError, ValueError):
+                        delay = 3 * (2 ** attempt)
+                    print(f"  [{model}] Tentando novamente em {delay}s.")
+                    time.sleep(delay)
+            except urllib.error.URLError as e:
+                print(f"  [{model}] URLError: {e.reason}")
+                if attempt < 2:
+                    time.sleep(3 * (2 ** attempt))
+            except Exception as e:
+                print(f"  [{model}] Erro: {type(e).__name__}: {e}")
+                break
     return None, None
 
 
 print("=" * 60)
-print("ETAPA 1: Buscando imagem no Unsplash...")
-unsplash_query = UNSPLASH_QUERIES.get(image_key, DEFAULT_UNSPLASH_QUERY)
-cover_image = buscar_imagem_unsplash(unsplash_query)
-if cover_image:
-    print(f"Imagem Unsplash OK")
-else:
-    print("Unsplash nao retornou imagem, post ficara sem capa.")
+print("ETAPA 1: Buscando imagem no Pexels...")
+pexels_query = PEXELS_QUERIES.get(image_key, DEFAULT_PEXELS_QUERY)
+try:
+    cover = search_pexels_image(pexels_query, pexels_key, DEFAULT_PEXELS_QUERY)
+except RuntimeError as error:
+    print(f"ERRO: {error}")
+    sys.exit(1)
+
+if not cover:
+    print("ERRO: Pexels nao retornou imagem; cancelando para nao salvar artigo sem capa.")
+    sys.exit(1)
+
+cover_image = cover["image_url"]
+print(f"Imagem Pexels OK: {cover_image[:80]}...")
 
 
 print("\n" + "=" * 60)
@@ -192,9 +187,9 @@ system_artigo = (
     "Você é o redator editorial do blog do **Seu Market BR**, uma empresa brasileira que atua no segmento de minimercados autônomos em condomínios.\n\n"
     "Sua principal missão é produzir conteúdos informativos, educativos e relevantes sobre o mercado de minimercados autônomos, conveniência, varejo autônomo, comportamento do consumidor, novas formas de comprar, operação de pequenos pontos de venda, tecnologia aplicada ao varejo e transformação da experiência de compra em condomínios brasileiros.\n\n"
     "O artigo NÃO deve ser tratado como uma propaganda do Seu Market BR. A prioridade é construir autoridade sobre o mercado autônomo como categoria, explicando conceitos, tendências, comportamentos, desafios, oportunidades e mudanças que esse modelo representa para consumidores, condomínios e para o varejo.\n\n"
-    "O Seu Market BR pode aparecer naturalmente quando houver relação direta com o assunto, mas nunca deve ser forçado dentro do texto. A prioridade é falar sobre o mercado autônomo, e não sobre o que o Seu Market BR possui.\n\n"
+    "O conteúdo deve tratar do mercado e do tema proposto, sem mencionar o Seu Market BR nem atribuir características a qualquer empresa específica.\n\n"
     "## OBJETIVO EDITORIAL\n"
-    "Escreva como um especialista que conhece o mercado de minimercados autônomos e consegue explicar o assunto de maneira simples, clara e interessante para uma pessoa comum. O leitor deve terminar o artigo entendendo melhor o tema abordado. O conteúdo deve funcionar mesmo que o nome Seu Market BR seja removido do artigo. Evite transformar o texto em apresentação comercial da empresa. Não fique repetindo o nome Seu Market BR ao longo do artigo. Quando o tema permitir uma conexão natural com a empresa, uma breve menção institucional pode ser feita, desde que baseada exclusivamente nos fatos autorizados no bloco SEU_MARKET_BR_FACTS.\n\n"
+    "Escreva como um especialista que conhece o mercado de minimercados autônomos e consegue explicar o assunto de maneira simples, clara e interessante para uma pessoa comum. O leitor deve terminar o artigo entendendo melhor o tema abordado. Não mencione empresas específicas nem atribua a elas funcionalidades ou processos.\n\n"
     "## REGRAS ABSOLUTAS DE FORMATAÇÃO\n"
     "NUNCA usar bullet points.\n"
     "NUNCA usar listas numeradas.\n"
@@ -211,47 +206,75 @@ system_artigo = (
     "NUNCA use travessão (—), meia-risca (–) ou hífen (-) para separar ideias dentro de uma frase no lugar de vírgulas. "
     "Quando precisar intercalar uma explicação ou complemento dentro de uma frase, use vírgulas. "
     "O hífen (-) só é permitido em palavras compostas (ex: self-checkout, 24h, guarda-chuva).\n"
-    "O artigo deve ter no mínimo 1200 palavras.\n"
+    "O artigo final, quando reunidas as seções, deve ter no mínimo 1200 palavras. Cada resposta deve conter apenas a seção solicitada e respeitar o tamanho indicado no pedido.\n"
     "Escreva 100% em português do Brasil.\n\n"
     "## TOM E ESTILO\n"
-    "O texto deve parecer escrito por um redator humano especializado em varejo e comportamento do consumidor. Use linguagem natural, direta e fácil de compreender. Evite linguagem corporativa excessiva. Evite frases genéricas e artificiais. Não utilize expressões como 'Além disso', 'Em conclusão', 'Outrossim', 'Nesse contexto, é importante destacar' ou outras construções excessivamente previsíveis e artificiais. Não comece todos os artigos com a mesma estrutura. Não termine todos os artigos com a mesma estrutura. Varie o ritmo dos parágrafos. Use exemplos hipotéticos apenas quando forem claramente apresentados como exemplos, nunca como fatos. Não faça afirmações absolutas sem base.\n\n"
+    "O texto deve parecer escrito por um redator humano especializado em varejo e comportamento do consumidor. Use linguagem natural, direta e fácil de compreender. Evite linguagem corporativa excessiva. Evite frases genéricas e artificiais. Não utilize expressões como 'Além disso', 'Em conclusão', 'Outrossim', 'Nesse contexto, é importante destacar' ou outras construções excessivamente previsíveis e artificiais. Não comece todos os artigos com a mesma estrutura. Não termine todos os artigos com a mesma estrutura. Varie o ritmo dos parágrafos. Use exemplos hipotéticos apenas quando forem claramente apresentados como exemplos, nunca como fatos. Não faça afirmações absolutas sem base, não declare popularidade, frequência, tendências ou resultados como fatos sem uma fonte.\n\n"
     "## REGRA DE VERACIDADE\n"
-    "NUNCA invente números, estatísticas, pesquisas, percentuais, quantidade de clientes, quantidade de lojas, quantidade de condomínios, faturamento, crescimento, número de usuários ou qualquer outro dado quantitativo. NUNCA transforme uma possibilidade em fato. NUNCA atribua ao Seu Market BR uma informação que não esteja no bloco SEU_MARKET_BR_FACTS. NUNCA invente funcionalidades, equipamentos, tecnologias ou processos utilizados pela empresa. Quando não houver informação suficiente para afirmar algo sobre a empresa, simplesmente não faça a afirmação.\n\n"
+    "NUNCA invente números, estatísticas, pesquisas, percentuais, quantidade de clientes, quantidade de lojas, quantidade de condomínios, faturamento, crescimento, número de usuários ou qualquer outro dado quantitativo. NUNCA transforme uma possibilidade em fato. Não atribua funcionalidades, equipamentos, tecnologias ou processos a empresas específicas. Quando não houver informação suficiente para uma afirmação, omita-a ou apresente-a claramente como possibilidade.\n\n"
     "## O QUE NÃO AFIRMAR SOBRE O SEU MARKET BR\n"
     "Não afirmar número de unidades instaladas. Não afirmar quantidade de condomínios atendidos. Não afirmar quantidade de clientes ou usuários. Não afirmar faturamento. Não afirmar crescimento percentual. Não afirmar que os produtos são mais baratos que supermercados. Não afirmar que o Seu Market BR possui aplicativo de compras. Não afirmar que o consumidor precisa de aplicativo para comprar. Não afirmar identificação por app, biometria ou reconhecimento facial. Não inventar equipamentos, sistemas de segurança, tecnologias de pagamento ou integrações tecnológicas não autorizadas.\n\n"
     "## COMO TRATAR TECNOLOGIA E AUTOMAÇÃO\n"
-    "Ao falar sobre tecnologia no mercado autônomo, diferencie claramente o que é uma característica geral do setor daquilo que é uma característica específica do Seu Market BR. É permitido explicar como tecnologias podem ser utilizadas no mercado autônomo de maneira geral. Uma tecnologia só pode ser atribuída ao Seu Market BR se estiver explicitamente no bloco SEU_MARKET_BR_FACTS.\n\n"
+    "Ao falar sobre tecnologia no mercado autônomo, descreva possibilidades gerais do setor sem atribuí-las a uma empresa ou operador específico.\n\n"
     "## MENÇÕES AO SEU MARKET BR\n"
-    "A empresa não precisa aparecer em todos os artigos. Se o assunto não exigir uma conexão direta com a empresa, produza o artigo exclusivamente sobre o mercado e o tema proposto. Se houver uma conexão natural, faça uma menção breve e contextualizada. Nunca repita o nome Seu Market BR artificialmente. Nunca transforme um artigo educativo em uma página de vendas. Nunca utilize frases como 'por isso, escolha o Seu Market BR' ou outras chamadas comerciais.\n\n"
+    "Não mencione o Seu Market BR, outras empresas ou marcas no corpo do artigo. Não transforme o conteúdo educativo em uma página de vendas.\n\n"
     "## LINKS\n"
-    "O único link permitido é https://seumarketbr.com.br. Não inserir nenhum outro link. Não inserir links para pesquisas, notícias, concorrentes, redes sociais ou sites externos. Não criar URLs fictícias.\n\n"
+    "Não inserir links, URLs, referências a pesquisas ou endereços de sites.\n\n"
     "## ESTRUTURA DO ARTIGO\n"
     "O artigo deve começar apresentando o assunto de forma interessante, sem introduções genéricas. Depois, desenvolva o tema progressivamente. Utilize pelo menos 4 seções com títulos em ##. Cada seção deve acrescentar uma ideia relevante. Inclua explicações, contexto, exemplos e consequências práticas quando pertinentes. Evite repetir a mesma ideia com palavras diferentes apenas para aumentar palavras. O encerramento deve sintetizar a ideia central de maneira natural, sem 'Em conclusão' e sem transformar o final em propaganda. Não adicionar CTA. Não pedir para o leitor entrar em contato, conhecer o site, comprar, contratar ou visitar uma loja.\n\n"
     "Retorne SOMENTE o texto do artigo em markdown. Nenhum JSON, nenhuma explicação extra."
 )
 
-user_artigo = (
-    f"Data atual: {today}\n"
-    f"Tema: {topic}\n\n"
-    f"Fatos autorizados sobre o Seu Market BR (use SOMENTE esses quando relevante, nunca invente outros):\n{SEU_MARKET_BR_FACTS}\n\n"
-    "Escreva um artigo com NO MÍNIMO 1200 palavras em português do Brasil, seguindo rigorosamente todas as regras acima. "
-    "Use ## para títulos de seção e **negrito** apenas para ênfase realmente necessária. "
-    "Apenas parágrafos corridos, sem listas, sem traços, sem tabelas.\n\n"
-    "ATENÇÃO ESPECIAL À PONTUAÇÃO: não use travessão, meia-risca nem hífen para intercalar ideias — use vírgulas. "
-    "Não use *asterisco simples* em nenhuma palavra ou expressão.\n\n"
-    "Antes de finalizar, verifique internamente se o texto contém alguma informação inventada sobre o Seu Market BR, "
-    "alguma tecnologia não autorizada, algum número não fornecido, alguma afirmação de preço ou algum link externo. "
-    "Se encontrar qualquer informação não autorizada, remova-a antes de entregar o artigo.\n\n"
-    "Retorne SOMENTE o texto markdown do artigo, sem nenhum JSON ou explicação."
-)
+article_sections = [
+    ("Panorama e contexto", "Apresente o tema, explique o contexto e por que ele importa."),
+    ("Como funciona na prática", "Explique como o tema aparece no cotidiano, com exemplos hipotéticos claramente identificados."),
+    ("Impactos para moradores e condomínios", "Explore efeitos, oportunidades e limites para as pessoas e para a gestão condominial."),
+    ("Desafios e cuidados importantes", "Analise riscos, dúvidas e cuidados relevantes sem inventar características da empresa."),
+    ("O que observar daqui para frente", "Reúna critérios práticos para avaliar o tema e encerre de forma natural, sem chamada comercial."),
+]
+section_titles = [section[0] for section in article_sections]
+generated_sections = []
 
-content, model_usado = chamar_api([
-    {"role": "system", "content": system_artigo},
-    {"role": "user", "content": user_artigo}
-], max_tokens=4000)
+for index, (heading, focus) in enumerate(article_sections, start=1):
+    other_sections = ", ".join(
+        title for title in section_titles if title != heading
+    )
+    section_prompt = (
+        f"Data atual: {today}\nTema do artigo: {topic}\n"
+        f"Esta é a seção {index} de {len(article_sections)} de um artigo maior. "
+        f"Foco exclusivo desta seção: {focus}\n"
+        f"As outras seções cobrem: {other_sections}. Evite repetir esses assuntos.\n\n"
+        f"Escreva somente a seção intitulada exatamente \"## {heading}\", com pelo menos 250 palavras "
+        "em português do Brasil. Use parágrafos corridos, sem listas, tabelas ou bullets. "
+        "Não invente estatísticas, funcionalidades, tecnologias, preços ou fatos sobre empresas. "
+        "Não mencione marcas nem inclua links. Não use travessões ou meia-risca. "
+        "Retorne somente o texto markdown desta seção."
+    )
+    section_content, section_model = chamar_api([
+        {"role": "system", "content": system_artigo},
+        {"role": "user", "content": section_prompt},
+    ], max_tokens=1800, min_words=250)
 
-if not content:
-    print("ETAPA 2 falhou: todos os modelos truncaram ou falharam.")
+    if not section_content:
+        print(f"ETAPA 2 falhou: nao foi possivel gerar a secao {index}/5 ({heading}).")
+        sys.exit(1)
+
+    section_content = section_content.strip()
+    heading_match = re.search(r"(?m)^##\s+.*$", section_content)
+    if heading_match:
+        section_body = section_content[heading_match.end():].strip()
+        section_content = f"## {heading}\n\n{section_body}"
+    else:
+        section_content = f"## {heading}\n\n{section_content}"
+    generated_sections.append(section_content)
+    print(f"  Secao {index}/5 gerada com [{section_model}].")
+
+content = "\n\n".join(generated_sections)
+model_usado = "geracao por secoes"
+
+quality_issues = article_quality_issues(content)
+if quality_issues:
+    print(f"ERRO: artigo rejeitado: {'; '.join(quality_issues)}.")
     sys.exit(1)
 
 word_count = len(content.split())
@@ -294,20 +317,12 @@ if meta_raw:
         if m:
             excerpt = m.group(1).strip()
 
-if not title:
-    for line in content.splitlines():
-        line = line.strip().lstrip("#").strip()
-        if len(line) > 10:
-            title = line[:100]
-            break
-if not title:
-    title = f"Minimercado autônomo em condomínios: {today}"
+if not title or title.casefold() in {heading.casefold() for heading in section_titles}:
+    title = fallback_article_title(topic)
+else:
+    title = fallback_article_title(title)
 if not excerpt:
-    for line in content.splitlines():
-        line = line.strip()
-        if len(line) > 40 and not line.startswith("#"):
-            excerpt = line[:200]
-            break
+    excerpt = fallback_excerpt(content)
 
 print(f"Titulo: {title}")
 print(f"Excerpt: {excerpt[:80]}...")
@@ -340,6 +355,8 @@ post = {
     "readingTime": reading_time,
     "featured": False,
     "coverImage": cover_image,
+    "coverImagePhotographer": cover["photographer"],
+    "coverImageSourceUrl": cover["source_url"],
     "tags": tags,
 }
 

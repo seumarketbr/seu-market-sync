@@ -9,10 +9,12 @@
   "date": "2026-10-16",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/35410014/pexels-photo-35410014.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "Sơn Nguyễn",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-urban-residential-apartment-buildings-35410014/"
 }

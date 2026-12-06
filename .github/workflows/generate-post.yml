@@ -40,6 +40,7 @@ jobs:
         run: python .github/scripts/generate_post.py
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TOPIC: ${{ github.event.inputs.topic }}
           FORCE: ${{ github.event.inputs.force }}
 
@@ -58,7 +59,7 @@ jobs:
           git push
 
       - name: Disparar deploy no Cloudflare
-        if: success()
+        if: success() && github.ref == 'refs/heads/main'
         env:
           DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
         run: |

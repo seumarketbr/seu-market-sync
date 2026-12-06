@@ -9,10 +9,12 @@
   "date": "2026-11-22",
   "readingTime": 12,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/21840673/pexels-photo-21840673.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "Kuan-yu Huang",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/exterior-of-a-building-21840673/"
 }

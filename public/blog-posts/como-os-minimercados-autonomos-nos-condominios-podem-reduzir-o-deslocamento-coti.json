@@ -9,10 +9,12 @@
   "date": "2026-10-05",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/20315538/pexels-photo-20315538.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Zeynep Sude  Emek",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/vendor-at-his-grocery-stall-20315538/"
 }

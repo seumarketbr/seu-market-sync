@@ -9,10 +9,12 @@
   "date": "2026-10-14",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/7363085/pexels-photo-7363085.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "gestão",
     "síndico",
     "condomínio"
-  ]
+  ],
+  "coverImagePhotographer": "RDNE Stock project",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-bag-with-groceries-on-the-floor-7363085/"
 }

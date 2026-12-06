@@ -9,12 +9,14 @@
   "date": "2026-10-01",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/40065489/pexels-photo-40065489.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "modelos",
     "espaço",
     "compact",
     "smart",
     "prime"
-  ]
+  ],
+  "coverImagePhotographer": "Jan van der Wolf",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-apartment-building-in-delft-with-glass-balconies-40065489/"
 }

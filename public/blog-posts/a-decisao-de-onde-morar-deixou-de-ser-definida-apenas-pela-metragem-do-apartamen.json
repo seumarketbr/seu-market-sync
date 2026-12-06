@@ -9,10 +9,12 @@
   "date": "2026-11-22",
   "readingTime": 10,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/36080798/pexels-photo-36080798.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "Eliezer Muller",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/sunlit-entrance-of-a-convenience-store-interior-36080798/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-10-05",
   "readingTime": 7,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/36578708/pexels-photo-36578708.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "segurança",
     "câmeras",
     "controle de acesso"
-  ]
+  ],
+  "coverImagePhotographer": "atelierbyvineeth . . .",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/black-and-white-urban-security-scene-at-night-36578708/"
 }

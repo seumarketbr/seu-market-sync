@@ -9,12 +9,14 @@
   "date": "2026-10-14",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/15460720/pexels-photo-15460720.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "modelos",
     "espaço",
     "compact",
     "smart",
     "prime"
-  ]
+  ],
+  "coverImagePhotographer": "Ryan Morris",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/store-in-town-at-night-15460720/"
 }

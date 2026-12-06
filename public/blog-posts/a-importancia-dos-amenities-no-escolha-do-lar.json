@@ -9,10 +9,12 @@
   "date": "2026-09-24",
   "readingTime": 4,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/13008485/pexels-photo-13008485.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "valorização",
     "imóvel",
     "amenities"
-  ]
+  ],
+  "coverImagePhotographer": "WASSIM AHMED",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/a-grayscale-of-a-bar-counter-with-various-snacks-13008485/"
 }

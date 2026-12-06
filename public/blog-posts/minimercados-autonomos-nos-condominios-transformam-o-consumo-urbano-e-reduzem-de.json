@@ -9,10 +9,12 @@
   "date": "2026-11-20",
   "readingTime": 6,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "sustentabilidade",
     "consumo local",
     "proximidade"
-  ]
+  ],
+  "coverImagePhotographer": "Anya Richter",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/person-selecting-fresh-produce-in-grocery-store-33784467/"
 }

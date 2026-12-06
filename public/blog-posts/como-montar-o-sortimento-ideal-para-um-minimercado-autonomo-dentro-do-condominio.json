@@ -9,10 +9,12 @@
   "date": "2026-11-17",
   "readingTime": 8,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "conveniência",
     "produtos",
     "24 horas"
-  ]
+  ],
+  "coverImagePhotographer": "Denys Shaiderov",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/modern-architecture-with-unique-window-design-39508252/"
 }

@@ -9,10 +9,12 @@
   "date": "2026-11-02",
   "readingTime": 1,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/38698664/pexels-photo-38698664.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "implantação",
     "instalação",
     "sem custo"
-  ]
+  ],
+  "coverImagePhotographer": "NAYEF ALENEZI",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/vintage-shop-scene-with-retro-weighing-scale-38698664/"
 }

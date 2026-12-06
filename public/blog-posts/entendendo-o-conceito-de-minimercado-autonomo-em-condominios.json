@@ -9,12 +9,14 @@
   "date": "2026-11-20",
   "readingTime": 5,
   "featured": false,
-  "coverImage": "",
+  "coverImage": "https://images.pexels.com/photos/31681835/pexels-photo-31681835.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
   "tags": [
     "modelos",
     "espaço",
     "compact",
     "smart",
     "prime"
-  ]
+  ],
+  "coverImagePhotographer": "J-Steve Pham",
+  "coverImageSourceUrl": "https://www.pexels.com/photo/high-rise-apartment-buildings-under-clear-sky-31681835/"
 }
