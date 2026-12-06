@@ -1,6 +1,11 @@
 import unittest
 
-from article_generation_helpers import article_quality_issues, infer_topic_metadata
+from article_generation_helpers import (
+    article_quality_issues,
+    fallback_article_title,
+    fallback_excerpt,
+    infer_topic_metadata,
+)
 
 
 class ArticleGenerationHelperTests(unittest.TestCase):
@@ -28,6 +33,49 @@ class ArticleGenerationHelperTests(unittest.TestCase):
         content = "\n\n".join(sections + ["palavra " * 1196])
 
         self.assertEqual(article_quality_issues(content), [])
+
+    def test_article_validation_rejects_brand_mentions_and_urls(self):
+        content = (
+            "## Seção 1\n"
+            + "palavra " * 1200
+            + "\n\nSeu Market BR oferece isso. https://example.com"
+        )
+
+        issues = article_quality_issues(content)
+
+        self.assertTrue(any("company name" in issue for issue in issues))
+        self.assertTrue(any("URLs" in issue for issue in issues))
+
+    def test_article_validation_rejects_lists_and_disallowed_punctuation(self):
+        content = (
+            "## Seção 1\n"
+            + "palavra " * 1200
+            + "\n\n- item de lista\n"
+            + "### Subtítulo\n"
+            + "*itálico*\n"
+            + "uma frase — com travessão"
+        )
+
+        issues = article_quality_issues(content)
+
+        self.assertTrue(any("lists" in issue for issue in issues))
+        self.assertTrue(any("level-two" in issue for issue in issues))
+        self.assertTrue(any("italics" in issue for issue in issues))
+        self.assertTrue(any("dashes" in issue for issue in issues))
+
+    def test_fallback_metadata_uses_topic_and_complete_sentence(self):
+        topic = "Como o Pix mudou os pagamentos nos minimercados de condomínios"
+        content = (
+            "## Panorama\n\n"
+            "A forma de pagar mudou a rotina dos moradores. "
+            "Essa é uma segunda frase para o resumo."
+        )
+
+        self.assertEqual(fallback_article_title(topic), topic)
+        self.assertEqual(
+            fallback_excerpt(content),
+            "A forma de pagar mudou a rotina dos moradores.",
+        )
 
 
 if __name__ == "__main__":
