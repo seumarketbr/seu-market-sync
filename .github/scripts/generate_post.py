@@ -219,7 +219,7 @@ system_artigo = (
     "NUNCA use travessão (—), meia-risca (–) ou hífen (-) para separar ideias dentro de uma frase no lugar de vírgulas. "
     "Quando precisar intercalar uma explicação ou complemento dentro de uma frase, use vírgulas. "
     "O hífen (-) só é permitido em palavras compostas (ex: self-checkout, 24h, guarda-chuva).\n"
-    "O artigo deve ter no mínimo 1200 palavras.\n"
+    "O artigo final, quando reunidas as seções, deve ter no mínimo 1200 palavras. Cada resposta deve conter apenas a seção solicitada e respeitar o tamanho indicado no pedido.\n"
     "Escreva 100% em português do Brasil.\n\n"
     "## TOM E ESTILO\n"
     "O texto deve parecer escrito por um redator humano especializado em varejo e comportamento do consumidor. Use linguagem natural, direta e fácil de compreender. Evite linguagem corporativa excessiva. Evite frases genéricas e artificiais. Não utilize expressões como 'Além disso', 'Em conclusão', 'Outrossim', 'Nesse contexto, é importante destacar' ou outras construções excessivamente previsíveis e artificiais. Não comece todos os artigos com a mesma estrutura. Não termine todos os artigos com a mesma estrutura. Varie o ritmo dos parágrafos. Use exemplos hipotéticos apenas quando forem claramente apresentados como exemplos, nunca como fatos. Não faça afirmações absolutas sem base.\n\n"
@@ -238,29 +238,53 @@ system_artigo = (
     "Retorne SOMENTE o texto do artigo em markdown. Nenhum JSON, nenhuma explicação extra."
 )
 
-user_artigo = (
-    f"Data atual: {today}\n"
-    f"Tema: {topic}\n\n"
-    f"Fatos autorizados sobre o Seu Market BR (use SOMENTE esses quando relevante, nunca invente outros):\n{SEU_MARKET_BR_FACTS}\n\n"
-    "Escreva um artigo com NO MÍNIMO 1500 palavras em português do Brasil, seguindo rigorosamente todas as regras acima. "
-    "Use ## para títulos de seção e **negrito** apenas para ênfase realmente necessária. "
-    "Apenas parágrafos corridos, sem listas, sem traços, sem tabelas.\n\n"
-    "ATENÇÃO ESPECIAL À PONTUAÇÃO: não use travessão, meia-risca nem hífen para intercalar ideias — use vírgulas. "
-    "Não use *asterisco simples* em nenhuma palavra ou expressão.\n\n"
-    "Antes de finalizar, verifique internamente se o texto contém alguma informação inventada sobre o Seu Market BR, "
-    "alguma tecnologia não autorizada, algum número não fornecido, alguma afirmação de preço ou algum link externo. "
-    "Se encontrar qualquer informação não autorizada, remova-a antes de entregar o artigo.\n\n"
-    "Retorne SOMENTE o texto markdown do artigo, sem nenhum JSON ou explicação."
-)
+article_sections = [
+    ("Panorama e contexto", "Apresente o tema, explique o contexto e por que ele importa."),
+    ("Como funciona na prática", "Explique como o tema aparece no cotidiano, com exemplos hipotéticos claramente identificados."),
+    ("Impactos para moradores e condomínios", "Explore efeitos, oportunidades e limites para as pessoas e para a gestão condominial."),
+    ("Desafios e cuidados importantes", "Analise riscos, dúvidas e cuidados relevantes sem inventar características da empresa."),
+    ("O que observar daqui para frente", "Reúna critérios práticos para avaliar o tema e encerre de forma natural, sem chamada comercial."),
+]
+section_titles = [section[0] for section in article_sections]
+generated_sections = []
 
-content, model_usado = chamar_api([
-    {"role": "system", "content": system_artigo},
-    {"role": "user", "content": user_artigo}
-], max_tokens=6000, min_words=1200, min_sections=4)
+for index, (heading, focus) in enumerate(article_sections, start=1):
+    other_sections = ", ".join(
+        title for title in section_titles if title != heading
+    )
+    section_prompt = (
+        f"Data atual: {today}\nTema do artigo: {topic}\n"
+        f"Fatos autorizados sobre o Seu Market BR (use somente quando relevante):\n{SEU_MARKET_BR_FACTS}\n"
+        f"Esta é a seção {index} de {len(article_sections)} de um artigo maior. "
+        f"Foco exclusivo desta seção: {focus}\n"
+        f"As outras seções cobrem: {other_sections}. Evite repetir esses assuntos.\n\n"
+        f"Escreva somente a seção intitulada exatamente \"## {heading}\", com pelo menos 250 palavras "
+        "em português do Brasil. Use parágrafos corridos, sem listas, tabelas ou bullets. "
+        "Não invente estatísticas, funcionalidades, tecnologias, preços ou fatos sobre a empresa. "
+        "Não inclua links externos. Não use travessões ou meia-risca. "
+        "Retorne somente o texto markdown desta seção."
+    )
+    section_content, section_model = chamar_api([
+        {"role": "system", "content": system_artigo},
+        {"role": "user", "content": section_prompt},
+    ], max_tokens=1800, min_words=250)
 
-if not content:
-    print("ETAPA 2 falhou: nenhum modelo gerou artigo com pelo menos 1200 palavras e 4 secoes.")
-    sys.exit(1)
+    if not section_content:
+        print(f"ETAPA 2 falhou: nao foi possivel gerar a secao {index}/5 ({heading}).")
+        sys.exit(1)
+
+    section_content = section_content.strip()
+    heading_match = re.search(r"(?m)^##\s+.*$", section_content)
+    if heading_match:
+        section_body = section_content[heading_match.end():].strip()
+        section_content = f"## {heading}\n\n{section_body}"
+    else:
+        section_content = f"## {heading}\n\n{section_content}"
+    generated_sections.append(section_content)
+    print(f"  Secao {index}/5 gerada com [{section_model}].")
+
+content = "\n\n".join(generated_sections)
+model_usado = "geracao por secoes"
 
 quality_issues = article_quality_issues(content)
 if quality_issues:
