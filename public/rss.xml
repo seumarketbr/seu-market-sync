@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:39:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:49:55 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Como o Pix e o pagamento por aproximacao estao mudando os minimercados em condominios</title>
+      <link>https://seumarketbr.com.br/blog/como-o-pix-e-o-pagamento-por-aproximacao-estao-mudando-os-minimercados-em-condom</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais trouxe uma nova camada de conveniência para a rotina de quem vive ou trabalha nesses espaços.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/como-o-pix-e-o-pagamento-por-aproximacao-estao-mudando-os-minimercados-em-condom</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/14084245/pexels-photo-14084245.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/14084245/pexels-photo-14084245.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Minimercados autônomos transformam a rotina nos condomínios</title>
       <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios-1</link>
@@ -455,15 +464,6 @@
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/33234792/pexels-photo-33234792.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/33234792/pexels-photo-33234792.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O desafio de montar o sortimento certo para o varejo autônomo em condomínios</title>
-      <link>https://seumarketbr.com.br/blog/o-desafio-de-montar-o-sortimento-certo-para-o-varejo-autonomo-em-condominios</link>
-      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais trouxe uma nova dinâmica para o varejo de proximidade no Brasil, pois esse modelo opera na interseção entre a conveniência extr</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-desafio-de-montar-o-sortimento-certo-para-o-varejo-autonomo-em-condominios</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
