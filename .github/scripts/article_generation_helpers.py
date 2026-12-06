@@ -1,5 +1,10 @@
 import re
+import unicodedata
 
+PORTUGUESE_TITLE_STOPWORDS = {
+    "a", "as", "ao", "aos", "com", "da", "das", "de", "do", "dos",
+    "e", "em", "na", "nas", "no", "nos", "o", "os", "para", "por",
+}
 
 TOPIC_HINTS = (
     ("sustentabilidade", ("sustentabilidade", "sustentável", "deslocamento")),
@@ -37,12 +42,33 @@ def infer_topic_metadata(topic: str) -> tuple[str, str]:
     return image_key, CATEGORIES[image_key]
 
 
-def fallback_article_title(topic: str, max_length: int = 100) -> str:
+def fallback_article_title(topic: str, max_length: int = 80) -> str:
     title = " ".join(topic.split())
     if len(title) <= max_length:
         return title
-    prefix = title[: max_length - 3].rsplit(" ", 1)[0].rstrip(" ,;:")
-    return f"{prefix or title[: max_length - 3]}..."
+    prefix = title[:max_length].rsplit(" ", 1)[0].rstrip(" ,;:")
+    words = prefix.split()
+    while words and words[-1].casefold() in PORTUGUESE_TITLE_STOPWORDS:
+        words.pop()
+    return " ".join(words) or title[:max_length]
+
+
+def title_to_slug(title: str, max_length: int = 80) -> str:
+    normalized = unicodedata.normalize("NFD", title)
+    slug = "".join(
+        character
+        for character in normalized
+        if unicodedata.category(character) != "Mn"
+    )
+    slug = slug.lower()
+    slug = re.sub(r"[^a-z0-9\s-]", "", slug)
+    slug = re.sub(r"[\s-]+", "-", slug).strip("-")
+    if len(slug) > max_length:
+        slug = slug[:max_length].rsplit("-", 1)[0].rstrip("-")
+    parts = slug.split("-")
+    while parts and parts[-1] in PORTUGUESE_TITLE_STOPWORDS:
+        parts.pop()
+    return "-".join(parts)
 
 
 def fallback_excerpt(content: str, max_length: int = 200) -> str:

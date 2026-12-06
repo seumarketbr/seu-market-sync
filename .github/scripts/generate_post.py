@@ -1,4 +1,4 @@
-import os, json, urllib.request, urllib.error, sys, random, re, unicodedata
+import os, json, urllib.request, urllib.error, sys, random, re
 import time
 from datetime import datetime, timezone
 from image_search import search_pexels_image
@@ -8,6 +8,7 @@ from article_generation_helpers import (
     fallback_excerpt,
     infer_topic_metadata,
     normalize_article_punctuation,
+    title_to_slug,
 )
 
 now = datetime.now(timezone.utc)
@@ -83,15 +84,6 @@ tags_map = {
     "sustentabilidade": ["sustentabilidade", "consumo local", "proximidade"],
 }
 tags = tags_map.get(image_key, ["mercado autônomo", "condomínio"])
-
-
-def title_to_slug(title: str) -> str:
-    title = unicodedata.normalize("NFD", title)
-    title = "".join(c for c in title if unicodedata.category(c) != "Mn")
-    title = title.lower()
-    title = re.sub(r"[^a-z0-9\s-]", "", title)
-    title = re.sub(r"[\s-]+", "-", title).strip("-")
-    return title[:80]
 
 
 def chamar_api(messages, max_tokens=4000, min_words=0, min_sections=0):

@@ -6,6 +6,7 @@ from article_generation_helpers import (
     fallback_excerpt,
     infer_topic_metadata,
     normalize_article_punctuation,
+    title_to_slug,
 )
 
 
@@ -66,6 +67,10 @@ class ArticleGenerationHelperTests(unittest.TestCase):
 
     def test_fallback_metadata_uses_topic_and_complete_sentence(self):
         topic = "Como o Pix mudou os pagamentos nos minimercados de condomínios"
+        long_topic = (
+            "Como o Pix e o pagamento por aproximacao estao mudando os "
+            "minimercados em condominios"
+        )
         content = (
             "## Panorama\n\n"
             "A forma de pagar mudou a rotina dos moradores. "
@@ -73,6 +78,13 @@ class ArticleGenerationHelperTests(unittest.TestCase):
         )
 
         self.assertEqual(fallback_article_title(topic), topic)
+        self.assertEqual(
+            fallback_article_title(long_topic),
+            "Como o Pix e o pagamento por aproximacao estao mudando os minimercados",
+        )
+        slug = title_to_slug(long_topic)
+        self.assertLessEqual(len(slug), 80)
+        self.assertTrue(slug.endswith("minimercados"))
         self.assertEqual(
             fallback_excerpt(content),
             "A forma de pagar mudou a rotina dos moradores.",
