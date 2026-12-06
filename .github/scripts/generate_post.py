@@ -1,11 +1,16 @@
 import os, json, urllib.request, urllib.error, sys, random, re, unicodedata
+import time
 from datetime import datetime, timezone
 from image_search import search_pexels_image
+from article_generation_helpers import article_quality_issues, infer_topic_metadata
 
 now = datetime.now(timezone.utc)
 today = now.strftime("%Y-%m-%d")
 hour = now.hour
-api_key = os.environ["OPENROUTER_API_KEY"]
+api_key = os.environ.get("OPENROUTER_API_KEY", "")
+if not api_key:
+    print("ERRO: OPENROUTER_API_KEY nao definida.")
+    sys.exit(1)
 pexels_key = os.environ.get("PEXELS_API_KEY", "")
 
 SEU_MARKET_BR_FACTS = """
@@ -56,15 +61,20 @@ TOPICOS_TECNOLOGIA = [
     ("sustentabilidade", "Como minimercados autônomos em condomínios contribuem para hábitos mais sustentáveis: menos deslocamento e compras de proximidade."),
 ]
 
-pool = TOPICOS_OPERACIONAL if hour < 12 else (TOPICOS_SINDICO if hour < 19 else TOPICOS_TECNOLOGIA)
-image_key, topic = random.choice(pool)
-
-if pool == TOPICOS_OPERACIONAL:
-    category = random.choice(["Como funciona", "Guias"])
-elif pool == TOPICOS_SINDICO:
-    category = random.choice(["Gestão condominial", "Para síndicos"])
+requested_topic = os.environ.get("TOPIC", "").strip()
+if requested_topic:
+    topic = requested_topic
+    image_key, category = infer_topic_metadata(topic)
 else:
-    category = random.choice(["Tecnologia", "Sustentabilidade"])
+    pool = TOPICOS_OPERACIONAL if hour < 12 else (TOPICOS_SINDICO if hour < 19 else TOPICOS_TECNOLOGIA)
+    image_key, topic = random.choice(pool)
+
+    if pool == TOPICOS_OPERACIONAL:
+        category = random.choice(["Como funciona", "Guias"])
+    elif pool == TOPICOS_SINDICO:
+        category = random.choice(["Gestão condominial", "Para síndicos"])
+    else:
+        category = random.choice(["Tecnologia", "Sustentabilidade"])
 
 tags_map = {
     "mercado_autonomo": ["mercado autônomo", "self-checkout", "conveniência"],
@@ -90,11 +100,11 @@ def title_to_slug(title: str) -> str:
     return title[:80]
 
 
-def chamar_api(messages, max_tokens=4000):
+def chamar_api(messages, max_tokens=4000, min_words=0, min_sections=0):
     MODELS = [
         "google/gemma-4-31b-it:free",
-        "nvidia/nemotron-3-super-120b-a12b:free",
-        "nvidia/nemotron-3-nano-30b-a3b:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "nvidia/nemotron-3.5-super-vl:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "openrouter/free",
     ]
@@ -116,31 +126,51 @@ def chamar_api(messages, max_tokens=4000):
                 "X-Title": "Seu Market Blog"
             }
         )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read())
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read())
                 choices = data.get("choices", [])
                 if not choices:
                     print(f"  [{model}] Sem choices.")
-                    continue
+                    break
                 finish = choices[0].get("finish_reason", "")
                 msg = choices[0].get("message", {})
                 print(f"  [{model}] finish_reason: {finish}")
                 if finish == "length":
                     print(f"  [{model}] Truncado, tentando proximo.")
-                    continue
+                    break
                 raw = (msg.get("content") or msg.get("reasoning") or "").strip()
                 if len(raw) < 50:
                     print(f"  [{model}] Resposta curta demais, pulando.")
-                    continue
+                    break
+                if min_words or min_sections:
+                    issues = article_quality_issues(raw, min_words, min_sections)
+                    if issues:
+                        print(f"  [{model}] Artigo incompleto: {'; '.join(issues)}.")
+                        break
                 print(f"  [{model}] OK ({len(raw)} chars)")
                 return raw, model
-        except urllib.error.HTTPError as e:
-            print(f"  [{model}] HTTPError {e.code}: {e.read().decode()[:200]}")
-        except urllib.error.URLError as e:
-            print(f"  [{model}] URLError: {e.reason}")
-        except Exception as e:
-            print(f"  [{model}] Erro: {type(e).__name__}: {e}")
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode("utf-8", errors="replace")[:200]
+                print(f"  [{model}] HTTPError {e.code}: {detail}")
+                if e.code != 429 and not 500 <= e.code < 600:
+                    break
+                if attempt < 2:
+                    retry_after = e.headers.get("Retry-After", "")
+                    try:
+                        delay = min(max(int(retry_after), 1), 20)
+                    except (TypeError, ValueError):
+                        delay = 3 * (2 ** attempt)
+                    print(f"  [{model}] Tentando novamente em {delay}s.")
+                    time.sleep(delay)
+            except urllib.error.URLError as e:
+                print(f"  [{model}] URLError: {e.reason}")
+                if attempt < 2:
+                    time.sleep(3 * (2 ** attempt))
+            except Exception as e:
+                print(f"  [{model}] Erro: {type(e).__name__}: {e}")
+                break
     return None, None
 
 
@@ -212,7 +242,7 @@ user_artigo = (
     f"Data atual: {today}\n"
     f"Tema: {topic}\n\n"
     f"Fatos autorizados sobre o Seu Market BR (use SOMENTE esses quando relevante, nunca invente outros):\n{SEU_MARKET_BR_FACTS}\n\n"
-    "Escreva um artigo com NO MÍNIMO 1200 palavras em português do Brasil, seguindo rigorosamente todas as regras acima. "
+    "Escreva um artigo com NO MÍNIMO 1500 palavras em português do Brasil, seguindo rigorosamente todas as regras acima. "
     "Use ## para títulos de seção e **negrito** apenas para ênfase realmente necessária. "
     "Apenas parágrafos corridos, sem listas, sem traços, sem tabelas.\n\n"
     "ATENÇÃO ESPECIAL À PONTUAÇÃO: não use travessão, meia-risca nem hífen para intercalar ideias — use vírgulas. "
@@ -226,10 +256,15 @@ user_artigo = (
 content, model_usado = chamar_api([
     {"role": "system", "content": system_artigo},
     {"role": "user", "content": user_artigo}
-], max_tokens=4000)
+], max_tokens=6000, min_words=1200, min_sections=4)
 
 if not content:
-    print("ETAPA 2 falhou: todos os modelos truncaram ou falharam.")
+    print("ETAPA 2 falhou: nenhum modelo gerou artigo com pelo menos 1200 palavras e 4 secoes.")
+    sys.exit(1)
+
+quality_issues = article_quality_issues(content)
+if quality_issues:
+    print(f"ERRO: artigo rejeitado: {'; '.join(quality_issues)}.")
     sys.exit(1)
 
 word_count = len(content.split())
@@ -286,6 +321,8 @@ if not excerpt:
         if len(line) > 40 and not line.startswith("#"):
             excerpt = line[:200]
             break
+if not excerpt:
+    excerpt = re.sub(r"\s+", " ", content).strip()[:200]
 
 print(f"Titulo: {title}")
 print(f"Excerpt: {excerpt[:80]}...")
