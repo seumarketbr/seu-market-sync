@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:59:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:44:21 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,13 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minimercados autônomos transformam a conveniência nos condomínios</title>
+      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-conveniencia-nos-condominios-3</link>
+      <description>A expansão de pontos de venda autônomos em áreas residenciais oferece produtos de consumo imediato 24 horas por dia, sem filas e sem a necessidade de operadores presenciais.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-conveniencia-nos-condominios-3</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Minimercados autônomos transformam a rotina de compras nos condomínios</title>
       <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-de-compras-nos-condominios</link>
@@ -357,13 +364,6 @@
       <description>Quando um condomínio começa a avaliar a possibilidade de instalar um minimercado autônomo, a primeira dúvida que surge costuma girar em torno do investimento inicial e das despesas recorrentes, pois o</description>
       <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-que-o-sindico-costuma-perguntar-sobre-custo</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A decisão de instalar um minimercado autônomo em um condomínio costuma chegar à pauta da assembleia </title>
-      <link>https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-chegar-a-</link>
-      <description>A decisão de instalar um minimercado autônomo em um condomínio costuma chegar à pauta da assembleia depois que moradores começam a relatar a conveniência de encontrar itens essenciais a poucos metros </description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-chegar-a-</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
