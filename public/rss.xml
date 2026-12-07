@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:07:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:08:11 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
+      <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais trouxe uma nova dinâmica para o varejo de proximidade no Brasil.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/33690927/pexels-photo-33690927.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/33690927/pexels-photo-33690927.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Como o Pix e o pagamento por aproximacao estao mudando os minimercados</title>
       <link>https://seumarketbr.com.br/blog/como-o-pix-e-o-pagamento-por-aproximacao-estao-mudando-os-minimercados</link>
@@ -451,15 +460,6 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/12935064/pexels-photo-12935064.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/12935064/pexels-photo-12935064.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>A transformação dos hábitos de consumo nos grandes centros urbanos trouxe para dentro dos condomínio</title>
-      <link>https://seumarketbr.com.br/blog/a-transformacao-dos-habitos-de-consumo-nos-grandes-centros-urbanos-trouxe-para-d</link>
-      <description>A transformação dos hábitos de consumo nos grandes centros urbanos trouxe para dentro dos condomínios uma demanda que, até pouco tempo, parecia restrita a ruas movimentadas ou centros comerciais. A po</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-transformacao-dos-habitos-de-consumo-nos-grandes-centros-urbanos-trouxe-para-d</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/35410014/pexels-photo-35410014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/35410014/pexels-photo-35410014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
