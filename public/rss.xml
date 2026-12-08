@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:08:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:40:52 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
+      <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas-1</link>
+      <description>O crescimento dos minimercados autônomos dentro de condomínios residenciais reflete uma mudança profunda na forma como as pessoas acessam produtos de consumo imediato.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas-1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/35285844/pexels-photo-35285844.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/35285844/pexels-photo-35285844.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
       <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas</link>
@@ -451,15 +460,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Minimercados autônomos transformam a rotina nos condomínios</title>
-      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios</link>
-      <description>O artigo explica como os minimercados 24 horas com autoatendimento estão crescendo nos condomínios, oferecendo praticidade e rapidez aos moradores sem a necessidade de funcionários presenciais.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-transformam-a-rotina-nos-condominios</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/12935064/pexels-photo-12935064.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/12935064/pexels-photo-12935064.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
