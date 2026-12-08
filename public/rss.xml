@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:40:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:08:37 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -23,6 +23,15 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/35285844/pexels-photo-35285844.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/35285844/pexels-photo-35285844.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
+    <item>
+      <title>O processo de implantação de um minimercado autônomo em condomínio: análise</title>
+      <link>https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise</link>
+      <description>O varejo brasileiro vem passando por uma transformação silenciosa nos últimos anos.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/13068378/pexels-photo-13068378.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/13068378/pexels-photo-13068378.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
     <item>
       <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
@@ -451,15 +460,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/12935049/pexels-photo-12935049.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/12935049/pexels-photo-12935049.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O self-checkout que transformou condomínios em minimercados 24 horas sem filas nem funcionários</title>
-      <link>https://seumarketbr.com.br/blog/o-self-checkout-que-transformou-condominios-em-minimercados-24-horas-sem-filas-n</link>
-      <description>À noite, moradores compram refrigerantes, biscoitos ou carregadores em totens de autoatendimento instalados no térreo, pagando em segundos e sem horário de fechamento.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-self-checkout-que-transformou-condominios-em-minimercados-24-horas-sem-filas-n</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
