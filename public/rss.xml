@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:24:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:49:05 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -23,6 +23,15 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/37863204/pexels-photo-37863204.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/37863204/pexels-photo-37863204.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
+    <item>
+      <title>O self-checkout em minimercados de condomínio: como funciona o totem, formas</title>
+      <link>https://seumarketbr.com.br/blog/o-self-checkout-em-minimercados-de-condominio-como-funciona-o-totem-formas</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais trouxe consigo uma mudança silenciosa na rotina de quem mora em áreas verticalizadas.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-self-checkout-em-minimercados-de-condominio-como-funciona-o-totem-formas</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/36771109/pexels-photo-36771109.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/36771109/pexels-photo-36771109.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
     <item>
       <title>Como funciona um minimercado autônomo 24h instalado dentro de um condomínio</title>
@@ -451,15 +460,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/15455017/pexels-photo-15455017.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/15455017/pexels-photo-15455017.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Como o varejo autônomo em condomínios transforma dados de consumo em experiências personalizadas</title>
-      <link>https://seumarketbr.com.br/blog/como-o-varejo-autonomo-em-condominios-transforma-dados-de-consumo-em-experiencia</link>
-      <description>O modelo autônomo gera fluxos contínuos de dados transacionais que revelam com precisão o que, quando e com que frequência os moradores consomem, permitindo decisões baseadas no consumo real.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/como-o-varejo-autonomo-em-condominios-transforma-dados-de-consumo-em-experiencia</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/7879858/pexels-photo-7879858.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/7879858/pexels-photo-7879858.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
