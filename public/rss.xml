@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:29:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:02:28 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -32,6 +32,15 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/64613/pexels-photo-64613.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/64613/pexels-photo-64613.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
+    <item>
+      <title>O self-checkout em minimercados de condomínio: como funciona o totem, formas</title>
+      <link>https://seumarketbr.com.br/blog/o-self-checkout-em-minimercados-de-condominio-como-funciona-o-totem-formas-3</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais trouxe para o dia a dia dos moradores uma dinâmica de compra que, até pouco tempo, era restrita a grandes...</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-self-checkout-em-minimercados-de-condominio-como-funciona-o-totem-formas-3</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/34357798/pexels-photo-34357798.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/34357798/pexels-photo-34357798.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
     <item>
       <title>Como funciona um minimercado autônomo 24h instalado dentro de um condomínio</title>
@@ -451,15 +460,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>A segurança sempre foi um dos pilares centrais para a viabilidade de qualquer operação varejista, ma</title>
-      <link>https://seumarketbr.com.br/blog/a-seguranca-sempre-foi-um-dos-pilares-centrais-para-a-viabilidade-de-qualquer-op</link>
-      <description>A segurança sempre foi um dos pilares centrais para a viabilidade de qualquer operação varejista, mas no modelo de minimercados autônomos ela assume contornos ainda mais estratégicos. Diferente de uma</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-seguranca-sempre-foi-um-dos-pilares-centrais-para-a-viabilidade-de-qualquer-op</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/17051853/pexels-photo-17051853.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/17051853/pexels-photo-17051853.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
