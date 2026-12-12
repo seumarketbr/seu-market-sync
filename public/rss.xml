@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:43:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:17:03 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Ascensão dos Pontos de Venda Autônomos em Condomínios</title>
+      <link>https://seumarketbr.com.br/blog/a-ascensao-dos-pontos-de-venda-autonomos-em-condominios</link>
+      <description>A conveniência de ter compras essenciais a poucos metros do elevador reflete a transformação nos hábitos de consumo e a crescente popularização de lojas autônomas em áreas residenciais brasileiras.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-ascensao-dos-pontos-de-venda-autonomos-em-condominios</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/36697163/pexels-photo-36697163.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/36697163/pexels-photo-36697163.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Como funciona um minimercado autônomo 24h instalado dentro de um condomínio</title>
       <link>https://seumarketbr.com.br/blog/como-funciona-um-minimercado-autonomo-24h-instalado-dentro-de-um-condominio-2</link>
@@ -451,15 +460,6 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/5762240/pexels-photo-5762240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/5762240/pexels-photo-5762240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>A decisão de instalar um minimercado autônomo em um condomínio costuma começar muito antes da assina</title>
-      <link>https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-comecar-m</link>
-      <description>A decisão de instalar um minimercado autônomo em um condomínio costuma começar muito antes da assinatura de qualquer contrato. O síndico, figura central nessa engrenagem, carrega a responsabilidade de</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-instalar-um-minimercado-autonomo-em-um-condominio-costuma-comecar-m</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/38527765/pexels-photo-38527765.png?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/38527765/pexels-photo-38527765.png?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
