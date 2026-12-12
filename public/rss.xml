@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:02:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:03:05 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Totens de autoatendimento: o coração dos minimercados autônomos em condomínios</title>
+      <link>https://seumarketbr.com.br/blog/totens-de-autoatendimento-o-coracao-dos-minimercados-autonomos-em-condominios</link>
+      <description>O artigo explica como os totens de autoatendimento deixam de ser acessórios para se tornarem a peça central que viabiliza a operação de minimercados sem caixas fixos dentro de condomínios residenciais e comerciais.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/totens-de-autoatendimento-o-coracao-dos-minimercados-autonomos-em-condominios</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/36596741/pexels-photo-36596741.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/36596741/pexels-photo-36596741.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O self-checkout em minimercados de condomínio: como funciona o totem, formas</title>
       <link>https://seumarketbr.com.br/blog/o-self-checkout-em-minimercados-de-condominio-como-funciona-o-totem-formas-1</link>
@@ -451,15 +460,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/31681835/pexels-photo-31681835.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/31681835/pexels-photo-31681835.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Minimercados autônomos nos condomínios transformam o consumo urbano e reduzem deslocamentos de carro</title>
-      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-nos-condominios-transformam-o-consumo-urbano-e-reduzem-de</link>
-      <description>A expansão de lojas autônomas dentro de residenciais aproxima produtos essenciais dos moradores, eliminando viagens de automóvel e diminuindo o impacto ambiental nas grandes cidades brasileiras.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-nos-condominios-transformam-o-consumo-urbano-e-reduzem-de</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/33784467/pexels-photo-33784467.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
