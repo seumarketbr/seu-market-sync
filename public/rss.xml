@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:27:36 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O processo de implantação de um minimercado autônomo em condomínio: análise</title>
+      <link>https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise-2</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais deixou de ser uma novidade pontual para se tornar uma característica cada vez mais presente na paisagem urbana...</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise-2</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/13068378/pexels-photo-13068378.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/13068378/pexels-photo-13068378.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
       <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas-2</link>
@@ -451,15 +460,6 @@
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/21840673/pexels-photo-21840673.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/21840673/pexels-photo-21840673.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O hábito de descer até a portaria ou caminhar até a esquina para comprar um item esquecido está muda</title>
-      <link>https://seumarketbr.com.br/blog/o-habito-de-descer-ate-a-portaria-ou-caminhar-ate-a-esquina-para-comprar-um-item</link>
-      <description>O hábito de descer até a portaria ou caminhar até a esquina para comprar um item esquecido está mudando de figura nos condomínios brasileiros. O que antes exigia chaves do carro, elevador lotado e fil</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-habito-de-descer-ate-a-portaria-ou-caminhar-ate-a-esquina-para-comprar-um-item</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/5762240/pexels-photo-5762240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/5762240/pexels-photo-5762240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
