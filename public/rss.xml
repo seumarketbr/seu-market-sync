@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:24:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:40:29 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Como amenities internos como academia, coworking e minimercado autônomo estão</title>
+      <link>https://seumarketbr.com.br/blog/como-amenities-internos-como-academia-coworking-e-minimercado-autonomo-estao</link>
+      <description>A decisão de escolher um endereço residencial sempre envolveu uma equação complexa entre localização, metragem, valor do metro quadrado e infraestrutura do entorno.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/como-amenities-internos-como-academia-coworking-e-minimercado-autonomo-estao</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
       <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas-5</link>
@@ -451,15 +460,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/39234009/pexels-photo-39234009.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/39234009/pexels-photo-39234009.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O movimento de levar pontos de venda para dentro dos condomínios residenciais deixou de ser uma novi</title>
-      <link>https://seumarketbr.com.br/blog/o-movimento-de-levar-pontos-de-venda-para-dentro-dos-condominios-residenciais-de</link>
-      <description>O movimento de levar pontos de venda para dentro dos condomínios residenciais deixou de ser uma novidade pontual para se tornar uma característica cada vez mais presente na rotina das grandes cidades </description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-movimento-de-levar-pontos-de-venda-para-dentro-dos-condominios-residenciais-de</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
