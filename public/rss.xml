@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:04:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:05:04 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minimercados autônomos em condomínios: o desafio de controlar perdas sem</title>
+      <link>https://seumarketbr.com.br/blog/minimercados-autonomos-em-condominios-o-desafio-de-controlar-perdas-sem</link>
+      <description>O artigo explora como a confiança e a autonomia dos minimercados sem atendentes exigem estratégias rigorosas de gestão de inventário para evitar furtos, erros de registro e danos aos produtos.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercados-autonomos-em-condominios-o-desafio-de-controlar-perdas-sem</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/38999361/pexels-photo-38999361.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/38999361/pexels-photo-38999361.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O processo de implantação de um minimercado autônomo em condomínio: análise</title>
       <link>https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise-4</link>
@@ -451,15 +460,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O cenário dos minimercados autônomos em condomínios</title>
-      <link>https://seumarketbr.com.br/blog/o-cenario-dos-minimercados-autonomos-em-condominios-3</link>
-      <description>O surgimento de pontos de venda autônomos dentro de áreas residenciais transformou a rotina de moradores que buscam praticidade sem sair do prédio, pois a proximidade elimina deslocamentos e filas típ</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-cenario-dos-minimercados-autonomos-em-condominios-3</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/9122014/pexels-photo-9122014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/9122014/pexels-photo-9122014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
