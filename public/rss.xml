@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:04:59 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>O processo de implantação de um minimercado autônomo em condomínio: análise</title>
+      <link>https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise-4</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais deixou de ser uma novidade pontual para se tornar uma dinâmica consolidada na paisagem urbana brasileira.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-processo-de-implantacao-de-um-minimercado-autonomo-em-condominio-analise-4</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/37856464/pexels-photo-37856464.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/37856464/pexels-photo-37856464.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>O mix ideal de produtos para um minimercado autônomo em condomínio: bebidas</title>
       <link>https://seumarketbr.com.br/blog/o-mix-ideal-de-produtos-para-um-minimercado-autonomo-em-condominio-bebidas-7</link>
@@ -451,15 +460,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/9122014/pexels-photo-9122014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/9122014/pexels-photo-9122014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>O conceito de varejo autônomo dentro de casa</title>
-      <link>https://seumarketbr.com.br/blog/o-conceito-de-varejo-autonomo-dentro-de-casa</link>
-      <description>A ideia de descer de elevador ou caminhar poucos metros pelo corredor do condomínio para resolver uma compra de última hora deixou de ser uma projeção futurista para se tornar parte da rotina de muito</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/o-conceito-de-varejo-autonomo-dentro-de-casa</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/16781258/pexels-photo-16781258.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/16781258/pexels-photo-16781258.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
