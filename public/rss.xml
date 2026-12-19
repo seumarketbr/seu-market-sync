@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:02:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:47:28 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Como propor e aprovar um minimercado autônomo em assembleia: argumentos</title>
+      <link>https://seumarketbr.com.br/blog/como-propor-e-aprovar-um-minimercado-autonomo-em-assembleia-argumentos</link>
+      <description>A proposta de instalar um minimercado autônomo dentro de um condomínio residencial tem deixado de ser uma novidade distante para se tornar um assunto presente em muitas assembleias de moradores.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/como-propor-e-aprovar-um-minimercado-autonomo-em-assembleia-argumentos</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/8293643/pexels-photo-8293643.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/8293643/pexels-photo-8293643.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Comparação dos modelos Compact (2x2m), Wall (3x1m), Smart (3x2m) e Prime (4x2m)</title>
       <link>https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-3</link>
@@ -451,15 +460,6 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/36730608/pexels-photo-36730608.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/36730608/pexels-photo-36730608.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Minimercado Autônomo: Conveniência 24 Horas Dentro do Condomínio</title>
-      <link>https://seumarketbr.com.br/blog/minimercado-autonomo-conveniencia-24-horas-dentro-do-condominio</link>
-      <description>O modelo elimina funcionários fixos usando self‑checkout e monitoramento remoto, reduzindo custos e permitindo compras rápidas a qualquer hora.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/minimercado-autonomo-conveniencia-24-horas-dentro-do-condominio</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/40061270/pexels-photo-40061270.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/40061270/pexels-photo-40061270.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
