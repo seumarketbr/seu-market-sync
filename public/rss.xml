@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:06:33 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -23,6 +23,15 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/5951182/pexels-photo-5951182.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/5951182/pexels-photo-5951182.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
+    <item>
+      <title>Os benefícios para síndicos: aproveitamento de áreas ociosas, redução</title>
+      <link>https://seumarketbr.com.br/blog/os-beneficios-para-sindicos-aproveitamento-de-areas-ociosas-reducao</link>
+      <description>A transformação dos espaços comuns em condomínios residenciais deixou de ser uma discussão restrita a salões de festas ou academias para alcançar uma nova fronteira: a conveniência de varejo autônomo.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/os-beneficios-para-sindicos-aproveitamento-de-areas-ociosas-reducao</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/4534504/pexels-photo-4534504.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/4534504/pexels-photo-4534504.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
     <item>
       <title>Como amenities internos como academia, coworking e minimercado autônomo estão</title>
@@ -451,15 +460,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/35410014/pexels-photo-35410014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/35410014/pexels-photo-35410014.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>A segurança como pilar do varejo autônomo em condomínios</title>
-      <link>https://seumarketbr.com.br/blog/a-seguranca-como-pilar-do-varejo-autonomo-em-condominios</link>
-      <description>O crescimento dos minimercados autônomos dentro de condomínios residenciais e comerciais trouxe uma nova dinâmica para o varejo de proximidade. Diferente de uma loja de rua tradicional, onde o fluxo d</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-seguranca-como-pilar-do-varejo-autonomo-em-condominios</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/23325481/pexels-photo-23325481.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/23325481/pexels-photo-23325481.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
