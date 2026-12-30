@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:43:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:43 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comparação dos modelos Compact (2x2m), Wall (3x1m), Smart (3x2m) e Prime (4x2m)</title>
+      <link>https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-4</link>
+      <description>O crescimento dos minimercados autônomos dentro de condomínios residenciais e comerciais reflete uma mudança profunda na forma como as pessoas acessam produtos de consumo imediato.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-4</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/4177709/pexels-photo-4177709.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/4177709/pexels-photo-4177709.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Segurança em minimercados autônomos: como câmeras, pagamento rastreável</title>
       <link>https://seumarketbr.com.br/blog/seguranca-em-minimercados-autonomos-como-cameras-pagamento-rastreavel-1</link>
@@ -451,15 +460,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/40065489/pexels-photo-40065489.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/40065489/pexels-photo-40065489.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Como o minimercado autônomo valoriza seu condomínio sem pesar no bolso dos moradores</title>
-      <link>https://seumarketbr.com.br/blog/2026-12-02-14</link>
-      <description>Descubra como a instalação de um minimercado autônomo 24h aumenta a conveniência e a valorização do imóvel sem gerar custos extras na taxa condominial.</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/2026-12-02-14</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.pollinations.ai/prompt/minimalist%20modern%20blog%20banner%2C%20upward%20growth%20arrow%20above%20a%20residential%20building%20silhouette%2C%20clean%20green%20palette%2C%20professional%20real%20estate%20aesthetic%2C%20no%20text?width=1200&amp;height=630&amp;nologo=true&amp;seed=96121" type="image/jpeg" length="0"/>
-      <media:content url="https://image.pollinations.ai/prompt/minimalist%20modern%20blog%20banner%2C%20upward%20growth%20arrow%20above%20a%20residential%20building%20silhouette%2C%20clean%20green%20palette%2C%20professional%20real%20estate%20aesthetic%2C%20no%20text?width=1200&amp;height=630&amp;nologo=true&amp;seed=96121" medium="image"/>
     </item>
   </channel>
 </rss>
