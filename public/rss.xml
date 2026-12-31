@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:46:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:33:14 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -15,6 +15,15 @@
       <link>https://seumarketbr.com.br</link>
     </image>
     <atom:link href="https://seumarketbr.com.br/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comparação dos modelos Compact (2x2m), Wall (3x1m), Smart (3x2m) e Prime (4x2m)</title>
+      <link>https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-5</link>
+      <description>A expansão dos minimercados autônomos dentro de condomínios residenciais e comerciais deixou de ser uma novidade pontual para se tornar uma camada permanente na dinâmica de consumo urbano brasileira.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-5</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/40069127/pexels-photo-40069127.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/40069127/pexels-photo-40069127.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
     <item>
       <title>Comparação dos modelos Compact (2x2m), Wall (3x1m), Smart (3x2m) e Prime (4x2m)</title>
       <link>https://seumarketbr.com.br/blog/comparacao-dos-modelos-compact-2x2m-wall-3x1m-smart-3x2m-e-prime-4x2m-4</link>
@@ -451,15 +460,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/19263207/pexels-photo-19263207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>A decisão de onde morar deixou de ser definida apenas pela localização, pela metragem ou pelo número</title>
-      <link>https://seumarketbr.com.br/blog/a-decisao-de-onde-morar-deixou-de-ser-definida-apenas-pela-localizacao-pela-metr</link>
-      <description>A decisão de onde morar deixou de ser definida apenas pela localização, pela metragem ou pelo número de quartos. Nos últimos anos, a infraestrutura interna do condomínio ganhou peso equivalente ou até</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/a-decisao-de-onde-morar-deixou-de-ser-definida-apenas-pela-localizacao-pela-metr</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/15460720/pexels-photo-15460720.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/15460720/pexels-photo-15460720.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
