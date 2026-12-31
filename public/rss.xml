@@ -7,7 +7,7 @@
     <link>https://seumarketbr.com.br</link>
     <description>Dicas, tendencias e novidades sobre minimercados autonomos em condominios.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:32:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:56 +0000</lastBuildDate>
     <generator>SeuMarketBR RSS Generator</generator>
     <image>
       <url>https://seumarketbr.com.br/logo.png</url>
@@ -32,6 +32,15 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/20885712/pexels-photo-20885712.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/20885712/pexels-photo-20885712.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
+    </item>
+    <item>
+      <title>Segurança em minimercados autônomos: como câmeras, pagamento rastreável</title>
+      <link>https://seumarketbr.com.br/blog/seguranca-em-minimercados-autonomos-como-cameras-pagamento-rastreavel-2</link>
+      <description>O crescimento dos minimercados autônomos em condomínios brasileiros mudou a relação dos moradores com a conveniência do dia a dia.</description>
+      <guid isPermaLink="true">https://seumarketbr.com.br/blog/seguranca-em-minimercados-autonomos-como-cameras-pagamento-rastreavel-2</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://images.pexels.com/photos/12540540/pexels-photo-12540540.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
+      <media:content url="https://images.pexels.com/photos/12540540/pexels-photo-12540540.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
     <item>
       <title>Comparação dos modelos Compact (2x2m), Wall (3x1m), Smart (3x2m) e Prime (4x2m)</title>
@@ -451,15 +460,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://images.pexels.com/photos/16914763/pexels-photo-16914763.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
       <media:content url="https://images.pexels.com/photos/16914763/pexels-photo-16914763.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
-    </item>
-    <item>
-      <title>Entendendo o cenário dos minimercados autônomos</title>
-      <link>https://seumarketbr.com.br/blog/entendendo-o-cenario-dos-minimercados-autonomos</link>
-      <description>A expansão dos minimercados autônomos em condomínios reflete uma mudança profunda na forma como os moradores acessam produtos de consumo imediato, pois a conveniência de ter um ponto de venda aberto 2</description>
-      <guid isPermaLink="true">https://seumarketbr.com.br/blog/entendendo-o-cenario-dos-minimercados-autonomos</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" length="0"/>
-      <media:content url="https://images.pexels.com/photos/39508252/pexels-photo-39508252.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" medium="image"/>
     </item>
   </channel>
 </rss>
